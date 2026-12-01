@@ -235,6 +235,7 @@ function togglePaneel(id){
 function pasFiltersToe(){
   var q = (document.getElementById('zoek').value || "").toLowerCase();
   var minU = parseFloat(document.getElementById('f-untappd').value) || 0;
+  var minAantal = parseInt(document.getElementById('f-aantal').value, 10) || 0;
   var maxP = parseFloat(document.getElementById('f-prijs').value) || 0;
   var alleenSterk = document.getElementById('f-sterk').checked;
   var verbergGehad = document.getElementById('f-verberg-gehad').checked;
@@ -251,6 +252,8 @@ function pasFiltersToe(){
     panel.querySelectorAll('.card').forEach(function(c){
       var ok = true;
       if(q && (c.textContent + " " + (c.dataset.shopnaam || "")).toLowerCase().indexOf(q) < 0) ok = false;
+      // aantal beoordelingen onbekend = niet aantoonbaar betrouwbaar: dan weg
+      if(ok && minAantal && !((parseInt(c.dataset.aantal, 10) || 0) > minAantal)) ok = false;
       if(ok && minU){
         var u = parseFloat(c.dataset.untappd);
         if(isNaN(u) || u < minU) ok = false;
@@ -301,6 +304,7 @@ function sorteerPanel(panel){
 function resetFilters(){
   document.getElementById('zoek').value = "";
   document.getElementById('f-untappd').value = "";
+  document.getElementById('f-aantal').value = "";
   document.getElementById('f-prijs').value = "";
   document.getElementById('f-sort').value = "";
   document.getElementById('f-sterk').checked = false;
@@ -577,6 +581,15 @@ def build_html(all_beers, sites, output_path, excel_name="bieroverzicht.xlsx"):
         <option value="4.6">4.60+</option>
       </select>
     </div>
+    <div>Minimaal aantal beoordelingen
+      <select id="f-aantal" onchange="pasFiltersToe()">
+        <option value="">alles</option>
+        <option value="50">meer dan 50 (eerste beoordelaars voorbij)</option>
+        <option value="100">meer dan 100</option>
+        <option value="200">meer dan 200 (score redelijk stabiel)</option>
+        <option value="500">meer dan 500 (score stabiel)</option>
+      </select>
+    </div>
     <div>Prijs maximaal
       <select id="f-prijs" onchange="pasFiltersToe()">
         <option value="">geen max</option><option value="5">&euro; 5</option>
@@ -729,6 +742,7 @@ def _card(beer, site, sites, price_lookup):
   data-naamkey="{e(_matchsleutel(None, beer.get('naam')))}"
   data-stijl="{e(beer.get('stijl'))}"
   data-untappd="{beer.get('untappd') if beer.get('untappd') is not None else ''}"
+  data-aantal="{beer.get('untappd_aantal') or ''}"
   data-prijs="{beer.get('prijs') if beer.get('prijs') is not None else ''}"
   data-sterk="{'1' if beer.get('sterke_voorkeur') else '0'}"
   data-gehad="{'1' if beer.get('gehad') else '0'}"

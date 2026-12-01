@@ -67,6 +67,10 @@ CATEGORIEEN = {
 }
 
 ALGEMEEN = [
+    "Filter 'minimaal aantal beoordelingen': de eerste ~50 beoordelingen komen vaak van "
+    "de brouwerij en haar omgeving en trekken de score omhoog; tot ~100 beweegt de score "
+    "nog flink, boven 200 is hij meestal redelijk stabiel en boven 500 stabiel. Bieren "
+    "waarvan het aantal onbekend is, vallen bij dit filter weg.",
     "Hetzelfde bier krijgt bij alle shops dezelfde naam, ook als de shops het verschillend "
     "schrijven (bijvoorbeeld 'White Dog Will It Float #27' en 'WILL IT FLOAT #27'). Alleen "
     "verschillen in schrijfwijze, een aangeplakt stijlwoord of een collab-partner tellen "
