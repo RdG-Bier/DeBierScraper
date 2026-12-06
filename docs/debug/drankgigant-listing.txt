@@ -6161,4 +6161,5 @@ overflow: auto
                       :class="{ 'block' : isMobile, 'hidden': !isMobile }">
                     <div class="flex place-content-center"
                          :class="{'hidden': blockOpen }">
-                        Toon filter                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
+                        Toon filter                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="pt-[2px] ml-2">
+                            <use 
