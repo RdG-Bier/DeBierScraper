@@ -72,7 +72,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=woocommerce-inline-inline-css */
 </style>
 <link rel='stylesheet' id='cmplz-general-css' href='https://www.dehopwinkel.nl/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1795738549' media='all' />
-<link rel='stylesheet' id='grw-public-main-css-css' href='https://www.dehopwinkel.nl/wp-content/plugins/widget-google-reviews/assets/7.3.2/css/public-main.css' media='all' />
+<link rel='stylesheet' id='grw-public-main-css-css' href='https://www.dehopwinkel.nl/wp-content/plugins/widget-google-reviews/assets/7.3.3/css/public-main.css' media='all' />
 <link rel='stylesheet' id='flatsome-woocommerce-wishlist-css' href='https://www.dehopwinkel.nl/wp-content/themes/flatsome/inc/integrations/wc-yith-wishlist/wishlist.css?ver=3.20.13' media='all' />
 <link rel='stylesheet' id='wcpa-frontend-css' href='https://www.dehopwinkel.nl/wp-content/plugins/woo-custom-product-addons/assets/css/style_1.css?ver=3.1.13' media='all' />
 <link rel='stylesheet' id='flatsome-main-css' href='https://www.dehopwinkel.nl/wp-content/themes/flatsome/assets/css/flatsome.css?ver=3.20.13' media='all' />
@@ -91,8 +91,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=flatsome-main-inline-css */
 </style>
 <link rel='stylesheet' id='flatsome-shop-css' href='https://www.dehopwinkel.nl/wp-content/themes/flatsome/assets/css/flatsome-shop.css?ver=3.20.13' media='all' />
-<link rel='stylesheet' id='cwginstock_frontend_css-css' href='https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/css/frontend.min.css?ver=1796429729' media='' />
-<link rel='stylesheet' id='cwginstock_bootstrap-css' href='https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/css/bootstrap.min.css?ver=7.5.9' media='' />
+<link rel='stylesheet' id='cwginstock_frontend_css-css' href='https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/css/frontend.min.css?ver=1796861779' media='' />
+<link rel='stylesheet' id='cwginstock_bootstrap-css' href='https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/css/bootstrap.min.css?ver=7.5.10' media='' />
 <link rel='stylesheet' id='cmplz-banner-1-optin-css' href='https://www.dehopwinkel.nl/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1795738613' media='all' />
 <script type="text/javascript">
             window._nslDOMReady = (function () {
@@ -132,7 +132,11 @@ var wc_single_product_params = {"i18n_required_rating_text":"Selecteer een waard
 </script>
 <script data-wp-strategy="defer" defer id="wc-single-product-js" src="https://www.dehopwinkel.nl/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=11.3.1"></script>
 <script data-wp-strategy="defer" id="wc-js-cookie-js" src="https://www.dehopwinkel.nl/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.1"></script>
-<script id="grw-public-main-js-js" defer="defer" src="https://www.dehopwinkel.nl/wp-content/plugins/widget-google-reviews/assets/7.3.2/js/public-main.js"></script>
+<script id="grw-public-main-js-js-extra">
+var GRW_PUBLIC_VARS = {"ajax":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php"};
+//# sourceURL=grw-public-main-js-js-extra
+</script>
+<script id="grw-public-main-js-js" defer="defer" src="https://www.dehopwinkel.nl/wp-content/plugins/widget-google-reviews/assets/7.3.3/js/public-main.js"></script>
 <script id="WCPAY_ASSETS-js-extra">
 var wcpayAssets = {"url":"https://www.dehopwinkel.nl/wp-content/plugins/woocommerce-payments/dist/"};
 //# sourceURL=WCPAY_ASSETS-js-extra
@@ -734,7 +738,7 @@ p.demo_store {
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=9960&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=9960&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
 		data-product-id="9960"
 		data-product-type="simple"
@@ -794,10 +798,10 @@ p.demo_store {
 	<form class="cart" action="https://www.dehopwinkel.nl/product/bevog-brewery-kaia/" method="post" enctype='multipart/form-data'>
 		
 			<div class="ux-quantity quantity buttons_added">
-		<input type="button" value="-" class="ux-quantity__button ux-quantity__button--minus button minus is-form" aria-label="Aantal met BEVOG Brewery - KAIA verlagen">				<label class="screen-reader-text" for="quantity_6b19803524ad8">BEVOG Brewery - KAIA aantal</label>
+		<input type="button" value="-" class="ux-quantity__button ux-quantity__button--minus button minus is-form" aria-label="Aantal met BEVOG Brewery - KAIA verlagen">				<label class="screen-reader-text" for="quantity_6b19fbc707b7f">BEVOG Brewery - KAIA aantal</label>
 		<input
 			type="number"
-						id="quantity_6b19803524ad8"
+						id="quantity_6b19fbc707b7f"
 			class="input-text qty text"
 			name="quantity"
 			value="1"
@@ -827,7 +831,7 @@ p.demo_store {
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=9960&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=9960&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
 		data-product-id="9960"
 		data-product-type="simple"
@@ -870,10 +874,10 @@ p.demo_store {
 <li class="cat-item cat-item-1479"><a href="https://www.dehopwinkel.nl/product-categorie/bierpakket/het-anker-imperial-malt-box-fles-75cl-whisky-20cl/">Het Anker - Imperial Malt Box fles 75cl.+ whisky 20cl.</a> <span class="count">(1)</span></li>
 </ul>
 </li>
-<li class="cat-item cat-item-22 cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/">Biersoorten</a> <span class="count">(418)</span><ul class='children'>
+<li class="cat-item cat-item-22 cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/">Biersoorten</a> <span class="count">(417)</span><ul class='children'>
 <li class="cat-item cat-item-561"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/alcoholvrij/">alcoholvrij</a> <span class="count">(6)</span></li>
 <li class="cat-item cat-item-30"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/barley-wine/">Barley Wine</a> <span class="count">(17)</span></li>
-<li class="cat-item cat-item-28"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/barrel-aged/">Barrel Aged</a> <span class="count">(86)</span></li>
+<li class="cat-item cat-item-28"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/barrel-aged/">Barrel Aged</a> <span class="count">(85)</span></li>
 <li class="cat-item cat-item-934"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/belgian-beer/">Belgian Beer</a> <span class="count">(40)</span></li>
 <li class="cat-item cat-item-604"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/belgian-blond/">Belgian Blond</a> <span class="count">(22)</span></li>
 <li class="cat-item cat-item-959"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/belgian-dubbel/">Belgian Dubbel</a> <span class="count">(8)</span></li>
@@ -903,14 +907,14 @@ p.demo_store {
 <li class="cat-item cat-item-24"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/smoothie-sour/">Smoothie Sour</a> <span class="count">(10)</span></li>
 <li class="cat-item cat-item-25"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/sour/">Sour</a> <span class="count">(11)</span></li>
 <li class="cat-item cat-item-699"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/sour-ale/">Sour Ale</a> <span class="count">(3)</span></li>
-<li class="cat-item cat-item-26"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/stout/">Stout</a> <span class="count">(108)</span></li>
+<li class="cat-item cat-item-26"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/stout/">Stout</a> <span class="count">(107)</span></li>
 <li class="cat-item cat-item-772"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/trappist/">Trappist</a> <span class="count">(16)</span></li>
 <li class="cat-item cat-item-398"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/tripel/">Tripel</a> <span class="count">(15)</span></li>
 <li class="cat-item cat-item-1396"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/weizen/">Weizen</a> <span class="count">(1)</span></li>
 <li class="cat-item cat-item-395"><a href="https://www.dehopwinkel.nl/product-categorie/biersoorten/witbier/">Witbier</a> <span class="count">(7)</span></li>
 </ul>
 </li>
-<li class="cat-item cat-item-17 cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/">Brouwerij</a> <span class="count">(450)</span><ul class='children'>
+<li class="cat-item cat-item-17 cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/">Brouwerij</a> <span class="count">(449)</span><ul class='children'>
 <li class="cat-item cat-item-160"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/100-watt/">100 Watt Brewery</a> <span class="count">(1)</span></li>
 <li class="cat-item cat-item-1489"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/3-sons-brewing-co/">3 Sons Brewing Co.</a> <span class="count">(1)</span></li>
 <li class="cat-item cat-item-1405"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/450-north-brewing-company/">450 North Brewing Company</a> <span class="count">(1)</span></li>
@@ -1011,7 +1015,7 @@ p.demo_store {
 <li class="cat-item cat-item-80"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/cloudwater/">Cloudwater</a> <span class="count">(2)</span></li>
 <li class="cat-item cat-item-726"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/cockroach-brew/">Cockroach Brew</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-741"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/counterpart-brewing/">Counterpart Brewing</a> <span class="count">(2)</span></li>
-<li class="cat-item cat-item-199"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/crak-brewery/">Crak Brewery</a> <span class="count">(1)</span></li>
+<li class="cat-item cat-item-199"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/crak-brewery/">Crak Brewery</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-81"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/croma/">Croma</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-82"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dankhouse-brewing/">Dankhouse Brewing</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-1028"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/de-dochter-van-de-korenaar/">De Dochter van de Korenaar</a> <span class="count">(2)</span></li>
@@ -1027,8 +1031,8 @@ p.demo_store {
 <li class="cat-item cat-item-325"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/drekker-brewing/">Drekker Brewing</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-85"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dugges-bryggeri/">Dugges Bryggeri</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-1132"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dutch-bargain/">Dutch Bargain</a> <span class="count">(0)</span></li>
-<li class="cat-item cat-item-1199"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dutch-fox-brewery-brouwerij/">Dutch Fox Brewery</a> <span class="count">(3)</span></li>
 <li class="cat-item cat-item-1198"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dutch-fox-brewery/">Dutch Fox Brewery</a> <span class="count">(0)</span></li>
+<li class="cat-item cat-item-1199"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/dutch-fox-brewery-brouwerij/">Dutch Fox Brewery</a> <span class="count">(3)</span></li>
 <li class="cat-item cat-item-1314"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/duvel-moortgat/">Duvel Moortgat</a> <span class="count">(1)</span></li>
 <li class="cat-item cat-item-785"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/eastside-brewing/">Eastside Brewing</a> <span class="count">(1)</span></li>
 <li class="cat-item cat-item-565"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/eggens/">Eggens</a> <span class="count">(2)</span></li>
@@ -1198,7 +1202,7 @@ p.demo_store {
 <li class="cat-item cat-item-1255"><a href="https://www.dehopwinkel.nl/product-categorie/brouwerij/zuyd-craft/">Zuyd Craft</a> <span class="count">(0)</span></li>
 </ul>
 </li>
-<li class="cat-item cat-item-128 cat-parent current-cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/landen/">Landen</a> <span class="count">(390)</span><ul class='children'>
+<li class="cat-item cat-item-128 cat-parent current-cat-parent"><a href="https://www.dehopwinkel.nl/product-categorie/landen/">Landen</a> <span class="count">(389)</span><ul class='children'>
 <li class="cat-item cat-item-183"><a href="https://www.dehopwinkel.nl/product-categorie/landen/australie/">Australië</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-185"><a href="https://www.dehopwinkel.nl/product-categorie/landen/belgie/">België</a> <span class="count">(60)</span></li>
 <li class="cat-item cat-item-171"><a href="https://www.dehopwinkel.nl/product-categorie/landen/brazilie/">Brazilië</a> <span class="count">(7)</span></li>
@@ -1213,7 +1217,7 @@ p.demo_store {
 <li class="cat-item cat-item-173"><a href="https://www.dehopwinkel.nl/product-categorie/landen/griekenland/">Griekenland</a> <span class="count">(5)</span></li>
 <li class="cat-item cat-item-178"><a href="https://www.dehopwinkel.nl/product-categorie/landen/hongarije/">Hongarije</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-418"><a href="https://www.dehopwinkel.nl/product-categorie/landen/ierland/">Ierland</a> <span class="count">(2)</span></li>
-<li class="cat-item cat-item-157"><a href="https://www.dehopwinkel.nl/product-categorie/landen/italie/">Italië</a> <span class="count">(1)</span></li>
+<li class="cat-item cat-item-157"><a href="https://www.dehopwinkel.nl/product-categorie/landen/italie/">Italië</a> <span class="count">(0)</span></li>
 <li class="cat-item cat-item-158"><a href="https://www.dehopwinkel.nl/product-categorie/landen/kroatie/">Kroatië</a> <span class="count">(4)</span></li>
 <li class="cat-item cat-item-1274"><a href="https://www.dehopwinkel.nl/product-categorie/landen/letland/">Letland</a> <span class="count">(2)</span></li>
 <li class="cat-item cat-item-129"><a href="https://www.dehopwinkel.nl/product-categorie/landen/nederland/">Nederland</a> <span class="count">(117)</span></li>
@@ -1296,7 +1300,71 @@ p.demo_store {
     <div class="row has-equal-box-heights equalize-box large-columns-5 medium-columns-3 small-columns-2 row-small slider row-slider slider-nav-reveal slider-nav-push"  data-flickity-options='{&quot;imagesLoaded&quot;: true, &quot;groupCells&quot;: &quot;100%&quot;, &quot;dragThreshold&quot; : 5, &quot;cellAlign&quot;: &quot;left&quot;,&quot;wrapAround&quot;: true,&quot;prevNextButtons&quot;: true,&quot;percentPosition&quot;: true,&quot;pageDots&quot;: false, &quot;rightToLeft&quot;: false, &quot;autoPlay&quot; : false}' >
 
   
-		<div class="product-small col has-hover product type-product post-3691 status-publish instock product_cat-barrel-aged product_cat-brouwerij product_cat-perennial-artisan-ales product_cat-stout product_cat-verenigde-staten-landen product_tag-amerikaans-bier product_tag-barrel-aged product_tag-bierbestellen product_tag-bieronline product_tag-craftbeer product_tag-goedkoopspeciaalbier product_tag-perennial-artisan-ales product_tag-stout product_tag-thuisbezorgd product_tag-usabeer product_tag-vatgerijpt has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+		<div class="product-small col has-hover product type-product post-3987 status-publish instock product_cat-brouwerij product_cat-stout product_cat-tsjechie product_cat-zichovec product_tag-barrel-aged product_tag-rodinny-pivovar-zichovec product_tag-stout product_tag-zichovec has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+	<div class="col-inner">
+	
+<div class="badge-container absolute left top z-1">
+
+</div>
+	<div class="product-small box ">
+		<div class="box-image">
+			<div class="image-none">
+				<a href="https://www.dehopwinkel.nl/product/zichovec-vanilla-coffee-stout-2023/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Rodinný pivovar Zichovec - Vanilla Coffee Stout 2023" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Rodinny-pivovar-Zichovec-Vanilla-Coffee-Stout-2023.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+			</div>
+			<div class="image-tools is-small top right show-on-hover">
+						<div class="wishlist-icon">
+			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
+				<i class="icon-heart" aria-hidden="true"></i>			</button>
+			<div class="wishlist-popup dark">
+				
+<div
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-3987 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="3987"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3987,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+>
+			
+			<!-- ADD TO WISHLIST -->
+			
+<div class="yith-wcwl-add-button">
+		<a
+		href="?add_to_wishlist=3987&#038;_wpnonce=ba1eab3643"
+		class="add_to_wishlist single_add_to_wishlist"
+		data-product-id="3987"
+		data-product-type="simple"
+		data-original-product-id="0"
+		data-title="Toevoegen aan verlanglijst"
+		rel="nofollow"
+	>
+		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
+</svg>		<span>Toevoegen aan verlanglijst</span>
+	</a>
+</div>
+
+			<!-- COUNT TEXT -->
+			
+			</div>
+			</div>
+		</div>
+					</div>
+			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
+							</div>
+			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
+				<a href="#quick-view" class="quick-view" role="button" data-prod="3987" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+					</div>
+
+		<div class="box-text box-text-products text-center grid-style-2">
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/zichovec-vanilla-coffee-stout-2023/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Zichovec &#8211; Vanilla Coffee Stout 2023</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;15,45</bdi></span></span>
+</div>		<p class="box-excerpt is-small">
+			Stout - Imperial / Double Coffee<BR>⭐4.19		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3987" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3987" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3987" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Zichovec - Vanilla Coffee Stout 2023&ldquo;" rel="nofollow" data-success_message="&ldquo;Zichovec - Vanilla Coffee Stout 2023&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3987" class="screen-reader-text">
+			</span>
+		</div>
+	</div>
+		</div>
+</div><div class="product-small col has-hover product type-product post-3691 status-publish instock product_cat-barrel-aged product_cat-brouwerij product_cat-perennial-artisan-ales product_cat-stout product_cat-verenigde-staten-landen product_tag-amerikaans-bier product_tag-barrel-aged product_tag-bierbestellen product_tag-bieronline product_tag-craftbeer product_tag-goedkoopspeciaalbier product_tag-perennial-artisan-ales product_tag-stout product_tag-thuisbezorgd product_tag-usabeer product_tag-vatgerijpt has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
 	<div class="col-inner">
 	
 <div class="badge-container absolute left top z-1">
@@ -1324,7 +1392,7 @@ p.demo_store {
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=3691&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=3691&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
 		data-product-id="3691"
 		data-product-type="simple"
@@ -1360,7 +1428,7 @@ p.demo_store {
 		</div>
 	</div>
 		</div>
-</div><div class="product-small col has-hover product type-product post-3725 status-publish instock product_cat-barrel-aged product_cat-brouwerij product_cat-polen product_cat-stout product_tag-barrel-aged-stout product_tag-funky-fluid has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+</div><div class="product-small col has-hover product type-product post-3663 status-publish last instock product_cat-barrel-aged product_cat-bottle-logic product_cat-brouwerij product_cat-stout product_cat-verenigde-staten-landen product_tag-barrel-aged product_tag-bierbestellen product_tag-bieronline product_tag-bottle-logic product_tag-craftbeer product_tag-goedkoopspeciaalbier product_tag-imperial product_tag-imperial-stout product_tag-speciaalbier product_tag-stout has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
 	<div class="col-inner">
 	
 <div class="badge-container absolute left top z-1">
@@ -1369,8 +1437,8 @@ p.demo_store {
 	<div class="product-small box ">
 		<div class="box-image">
 			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/funky-fluid-nothing-is-real/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Funky Fluid - Nothing is Real" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Funky-Fluid-Nothing-is-Real.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+				<a href="https://www.dehopwinkel.nl/product/bottle-logic-brewing-darkstar-november-2024/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Bottle Logic Brewing - Darkstar November (2024)" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Bottle-Logic-Brewing-Darkstar-November-2024-1.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
 			</div>
 			<div class="image-tools is-small top right show-on-hover">
 						<div class="wishlist-icon">
@@ -1379,18 +1447,18 @@ p.demo_store {
 			<div class="wishlist-popup dark">
 				
 <div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-3725 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="3725"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3725,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-3663 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="3663"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3663,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
 >
 			
 			<!-- ADD TO WISHLIST -->
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=3725&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=3663&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="3725"
+		data-product-id="3663"
 		data-product-type="simple"
 		data-original-product-id="0"
 		data-title="Toevoegen aan verlanglijst"
@@ -1411,15 +1479,207 @@ p.demo_store {
 			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
 							</div>
 			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="3725" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+				<a href="#quick-view" class="quick-view" role="button" data-prod="3663" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
 					</div>
 
 		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/funky-fluid-nothing-is-real/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Funky Fluid &#8211; Nothing is Real</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;16,45</bdi></span></span>
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/bottle-logic-brewing-darkstar-november-2024/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Bottle Logic Brewing &#8211; Darkstar November (2024)</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;37,99</bdi></span></span>
 </div>		<p class="box-excerpt is-small">
-			barrel aged Stout - Imperial / Double<BR>⭐4.20		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3725" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3725" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3725" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Funky Fluid - Nothing is Real&ldquo;" rel="nofollow" data-success_message="&ldquo;Funky Fluid - Nothing is Real&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3725" class="screen-reader-text">
+			barrel aged Stout - Imperial / Double<BR>⭐4.3		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3663" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3663" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3663" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Bottle Logic Brewing - Darkstar November (2024)&ldquo;" rel="nofollow" data-success_message="&ldquo;Bottle Logic Brewing - Darkstar November (2024)&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3663" class="screen-reader-text">
+			</span>
+		</div>
+	</div>
+		</div>
+</div><div class="product-small col has-hover product type-product post-5190 status-publish first instock product_cat-barrel-aged product_cat-bereta-brewing-co product_cat-brouwerij product_cat-roemenie product_cat-stout product_tag-bereta-brewing product_tag-bier-online-bestellen product_tag-bierwinkel product_tag-craftbeer product_tag-speciaalbierwebshop has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+	<div class="col-inner">
+	
+<div class="badge-container absolute left top z-1">
+
+</div>
+	<div class="product-small box ">
+		<div class="box-image">
+			<div class="image-none">
+				<a href="https://www.dehopwinkel.nl/product/bereta-brewing-co-mtt/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Bereta Brewing Co. - MTT" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/MTT.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+			</div>
+			<div class="image-tools is-small top right show-on-hover">
+						<div class="wishlist-icon">
+			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
+				<i class="icon-heart" aria-hidden="true"></i>			</button>
+			<div class="wishlist-popup dark">
+				
+<div
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-5190 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="5190"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:5190,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+>
+			
+			<!-- ADD TO WISHLIST -->
+			
+<div class="yith-wcwl-add-button">
+		<a
+		href="?add_to_wishlist=5190&#038;_wpnonce=ba1eab3643"
+		class="add_to_wishlist single_add_to_wishlist"
+		data-product-id="5190"
+		data-product-type="simple"
+		data-original-product-id="0"
+		data-title="Toevoegen aan verlanglijst"
+		rel="nofollow"
+	>
+		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
+</svg>		<span>Toevoegen aan verlanglijst</span>
+	</a>
+</div>
+
+			<!-- COUNT TEXT -->
+			
+			</div>
+			</div>
+		</div>
+					</div>
+			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
+							</div>
+			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
+				<a href="#quick-view" class="quick-view" role="button" data-prod="5190" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+					</div>
+
+		<div class="box-text box-text-products text-center grid-style-2">
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/bereta-brewing-co-mtt/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Bereta Brewing Co. &#8211; MTT</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;19,99</bdi></span></span>
+</div>		<p class="box-excerpt is-small">
+			Stout - Imperial / Double<BR>⭐4.16		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=5190" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_5190" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="5190" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Bereta Brewing Co. - MTT&ldquo;" rel="nofollow" data-success_message="&ldquo;Bereta Brewing Co. - MTT&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_5190" class="screen-reader-text">
+			</span>
+		</div>
+	</div>
+		</div>
+</div><div class="product-small col has-hover product type-product post-3432 status-publish instock product_cat-barrel-aged product_cat-brouwerij product_cat-central-waters product_cat-stout product_cat-verenigde-staten-landen has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+	<div class="col-inner">
+	
+<div class="badge-container absolute left top z-1">
+
+</div>
+	<div class="product-small box ">
+		<div class="box-image">
+			<div class="image-none">
+				<a href="https://www.dehopwinkel.nl/product/central-waters-brewing-twenty-six-xxvi-barrel-aged-stout-purple-label-2/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Central Waters Brewing - Twenty Six (XXVI) Barrel Aged Stout" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2024/12/Central-Waters-Brewing-Twenty-Six-XXVI-Barrel-Aged-Stout.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+			</div>
+			<div class="image-tools is-small top right show-on-hover">
+						<div class="wishlist-icon">
+			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
+				<i class="icon-heart" aria-hidden="true"></i>			</button>
+			<div class="wishlist-popup dark">
+				
+<div
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-3432 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="3432"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3432,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+>
+			
+			<!-- ADD TO WISHLIST -->
+			
+<div class="yith-wcwl-add-button">
+		<a
+		href="?add_to_wishlist=3432&#038;_wpnonce=ba1eab3643"
+		class="add_to_wishlist single_add_to_wishlist"
+		data-product-id="3432"
+		data-product-type="simple"
+		data-original-product-id="0"
+		data-title="Toevoegen aan verlanglijst"
+		rel="nofollow"
+	>
+		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
+</svg>		<span>Toevoegen aan verlanglijst</span>
+	</a>
+</div>
+
+			<!-- COUNT TEXT -->
+			
+			</div>
+			</div>
+		</div>
+					</div>
+			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
+							</div>
+			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
+				<a href="#quick-view" class="quick-view" role="button" data-prod="3432" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+					</div>
+
+		<div class="box-text box-text-products text-center grid-style-2">
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/central-waters-brewing-twenty-six-xxvi-barrel-aged-stout-purple-label-2/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Central Waters Brewing &#8211; Twenty Six (XXVI) Barrel Aged Stout &#8211; Purple Label</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;39,99</bdi></span></span>
+</div>		<p class="box-excerpt is-small">
+			Stout - Imperial / Double<BR>⭐4.37		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3432" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3432" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3432" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Central Waters Brewing - Twenty Six (XXVI) Barrel Aged Stout - Purple Label&ldquo;" rel="nofollow" data-success_message="&ldquo;Central Waters Brewing - Twenty Six (XXVI) Barrel Aged Stout - Purple Label&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3432" class="screen-reader-text">
+			</span>
+		</div>
+	</div>
+		</div>
+</div><div class="product-small col has-hover product type-product post-3643 status-publish instock product_cat-brouwerij product_cat-canada product_cat-le-ketch product_cat-stout product_tag-barrelaged product_tag-bieronline product_tag-le-ketch product_tag-onlinespeciaalbier product_tag-vatgerijpt has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+	<div class="col-inner">
+	
+<div class="badge-container absolute left top z-1">
+
+</div>
+	<div class="product-small box ">
+		<div class="box-image">
+			<div class="image-none">
+				<a href="https://www.dehopwinkel.nl/product/le-ketch-ptit-tonneau/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Le Ketch - P&#039;tit Tonneau" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+			</div>
+			<div class="image-tools is-small top right show-on-hover">
+						<div class="wishlist-icon">
+			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
+				<i class="icon-heart" aria-hidden="true"></i>			</button>
+			<div class="wishlist-popup dark">
+				
+<div
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-3643 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="3643"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3643,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+>
+			
+			<!-- ADD TO WISHLIST -->
+			
+<div class="yith-wcwl-add-button">
+		<a
+		href="?add_to_wishlist=3643&#038;_wpnonce=ba1eab3643"
+		class="add_to_wishlist single_add_to_wishlist"
+		data-product-id="3643"
+		data-product-type="simple"
+		data-original-product-id="0"
+		data-title="Toevoegen aan verlanglijst"
+		rel="nofollow"
+	>
+		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
+</svg>		<span>Toevoegen aan verlanglijst</span>
+	</a>
+</div>
+
+			<!-- COUNT TEXT -->
+			
+			</div>
+			</div>
+		</div>
+					</div>
+			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
+							</div>
+			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
+				<a href="#quick-view" class="quick-view" role="button" data-prod="3643" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+					</div>
+
+		<div class="box-text box-text-products text-center grid-style-2">
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/le-ketch-ptit-tonneau/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Le Ketch &#8211; P&#8217;tit Tonneau &#8211; Acerum</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;13,99</bdi></span></span>
+</div>		<p class="box-excerpt is-small">
+			Barrel Aged Stout- Imperial / Double<BR>⭐4.14		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3643" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3643" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3643" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Le Ketch - P&#039;tit Tonneau - Acerum&ldquo;" rel="nofollow" data-success_message="&ldquo;Le Ketch - P&#039;tit Tonneau - Acerum&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3643" class="screen-reader-text">
 			</span>
 		</div>
 	</div>
@@ -1452,7 +1712,7 @@ p.demo_store {
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=2523&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=2523&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
 		data-product-id="2523"
 		data-product-type="simple"
@@ -1488,7 +1748,7 @@ p.demo_store {
 		</div>
 	</div>
 		</div>
-</div><div class="product-small col has-hover product type-product post-1820 status-publish first instock product_cat-barrel-aged product_cat-hidden-springs-ale-works product_cat-stout product_cat-verenigde-staten-landen has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+</div><div class="product-small col has-hover product type-product post-2851 status-publish first instock product_cat-barrel-aged product_cat-brouwerij product_cat-omnipollo product_cat-stout product_cat-zweden product_tag-barrel-aged-beer product_tag-bierwinkel-etten-leur product_tag-craftbeerwebshop product_tag-omnipollo product_tag-other-half-brewing product_tag-speciaalbieronlinekopen product_tag-speciaalbierwebshop has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
 	<div class="col-inner">
 	
 <div class="badge-container absolute left top z-1">
@@ -1497,8 +1757,8 @@ p.demo_store {
 	<div class="product-small box ">
 		<div class="box-image">
 			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/hidden-springs-ale-works-in-between-dreams/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Hidden Springs Ale Works - In Between Dreams" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2024/06/105-Hidden-Springs-Ale-Works-In-Between-Dreams.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+				<a href="https://www.dehopwinkel.nl/product/omnipollo-barrel-aged-banana-cookie-kooks/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Omnipollo - Barrel Aged Banana Cookie Kooks" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2026/01/Omnipollo-Barrel-Aged-Banana-Cookie-Kooks.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
 			</div>
 			<div class="image-tools is-small top right show-on-hover">
 						<div class="wishlist-icon">
@@ -1507,18 +1767,18 @@ p.demo_store {
 			<div class="wishlist-popup dark">
 				
 <div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-1820 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="1820"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:1820,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-2851 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="2851"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:2851,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
 >
 			
 			<!-- ADD TO WISHLIST -->
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=1820&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=2851&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="1820"
+		data-product-id="2851"
 		data-product-type="simple"
 		data-original-product-id="0"
 		data-title="Toevoegen aan verlanglijst"
@@ -1539,79 +1799,15 @@ p.demo_store {
 			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
 							</div>
 			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="1820" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+				<a href="#quick-view" class="quick-view" role="button" data-prod="2851" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
 					</div>
 
 		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/hidden-springs-ale-works-in-between-dreams/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Hidden Springs Ale Works &#8211; In Between Dreams</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;42,89</bdi></span></span>
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/omnipollo-barrel-aged-banana-cookie-kooks/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Omnipollo &#8211; Barrel Aged Banana Cookie Kooks</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;17,95</bdi></span></span>
 </div>		<p class="box-excerpt is-small">
-			BA Stout - Imperial / Double<BR>⭐4.3		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=1820" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_1820" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="1820" data-product_sku="DH-105" aria-label="Toevoegen aan winkelwagen: &ldquo;Hidden Springs Ale Works - In Between Dreams&ldquo;" rel="nofollow" data-success_message="&ldquo;Hidden Springs Ale Works - In Between Dreams&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_1820" class="screen-reader-text">
-			</span>
-		</div>
-	</div>
-		</div>
-</div><div class="product-small col has-hover product type-product post-2924 status-publish instock product_cat-brouwerij product_cat-stout product_cat-tsjechie product_cat-zichovec product_tag-rodinny-pivovar-zichovec product_tag-zichovec has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
-	<div class="col-inner">
-	
-<div class="badge-container absolute left top z-1">
-
-</div>
-	<div class="product-small box ">
-		<div class="box-image">
-			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/zichovec-tonka-stout-2023/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Rodinný pivovar Zichovec - Tonka Stout 2023" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Rodinny-pivovar-Zichovec-Tonka-Stout-2023.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
-			</div>
-			<div class="image-tools is-small top right show-on-hover">
-						<div class="wishlist-icon">
-			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
-				<i class="icon-heart" aria-hidden="true"></i>			</button>
-			<div class="wishlist-popup dark">
-				
-<div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-2924 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="2924"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:2924,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
->
-			
-			<!-- ADD TO WISHLIST -->
-			
-<div class="yith-wcwl-add-button">
-		<a
-		href="?add_to_wishlist=2924&#038;_wpnonce=2616ab8161"
-		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="2924"
-		data-product-type="simple"
-		data-original-product-id="0"
-		data-title="Toevoegen aan verlanglijst"
-		rel="nofollow"
-	>
-		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
-</svg>		<span>Toevoegen aan verlanglijst</span>
-	</a>
-</div>
-
-			<!-- COUNT TEXT -->
-			
-			</div>
-			</div>
-		</div>
-					</div>
-			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
-							</div>
-			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="2924" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
-					</div>
-
-		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/zichovec-tonka-stout-2023/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Zichovec &#8211; Tonka Stout 2023</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;15,45</bdi></span></span>
-</div>		<p class="box-excerpt is-small">
-			Stout - Imperial / Double Pastry<BR>⭐4.16		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=2924" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_2924" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="2924" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Zichovec - Tonka Stout 2023&ldquo;" rel="nofollow" data-success_message="&ldquo;Zichovec - Tonka Stout 2023&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_2924" class="screen-reader-text">
+			Stout - Imperial / Double Pastry<BR>⭐4.23		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=2851" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_2851" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="2851" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Omnipollo - Barrel Aged Banana Cookie Kooks&ldquo;" rel="nofollow" data-success_message="&ldquo;Omnipollo - Barrel Aged Banana Cookie Kooks&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_2851" class="screen-reader-text">
 			</span>
 		</div>
 	</div>
@@ -1644,7 +1840,7 @@ p.demo_store {
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=3094&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=3094&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
 		data-product-id="3094"
 		data-product-type="simple"
@@ -1680,7 +1876,7 @@ p.demo_store {
 		</div>
 	</div>
 		</div>
-</div><div class="product-small col has-hover product type-product post-3695 status-publish last instock product_cat-barrel-aged product_cat-brouwerij product_cat-prairie-artisan-ales product_cat-stout product_cat-verenigde-staten-landen product_tag-craft-brewery product_tag-craftbeer product_tag-prairie-artisan-ales has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+</div><div class="product-small col has-hover product type-product post-1457 status-publish instock product_cat-barreled-souls product_cat-stout product_cat-verenigde-staten-landen has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
 	<div class="col-inner">
 	
 <div class="badge-container absolute left top z-1">
@@ -1689,8 +1885,8 @@ p.demo_store {
 	<div class="product-small box ">
 		<div class="box-image">
 			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/prairie-artisan-ales-bourbon-barrel-aged-weekend-2024/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Prairie Artisan Ales - Bourbon Barrel Aged Weekend (2024)" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/11/Prairie-Artisan-Ales-Bourbon-Barrel-Aged-Weekend-2024.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
+				<a href="https://www.dehopwinkel.nl/product/barreled-souls-brewing-company-wavy-daves/">
+					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Barreled Souls Brewing Company - Wavy Dave&#039;s" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2024/05/Barreled-Souls-Brewing-Company-Wavy-Daves.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
 			</div>
 			<div class="image-tools is-small top right show-on-hover">
 						<div class="wishlist-icon">
@@ -1699,18 +1895,18 @@ p.demo_store {
 			<div class="wishlist-popup dark">
 				
 <div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-3695 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="3695"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3695,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
+	class="yith-wcwl-add-to-wishlist add-to-wishlist-1457 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
+	data-fragment-ref="1457"
+	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:1457,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
 >
 			
 			<!-- ADD TO WISHLIST -->
 			
 <div class="yith-wcwl-add-button">
 		<a
-		href="?add_to_wishlist=3695&#038;_wpnonce=2616ab8161"
+		href="?add_to_wishlist=1457&#038;_wpnonce=ba1eab3643"
 		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="3695"
+		data-product-id="1457"
 		data-product-type="simple"
 		data-original-product-id="0"
 		data-title="Toevoegen aan verlanglijst"
@@ -1731,207 +1927,15 @@ p.demo_store {
 			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
 							</div>
 			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="3695" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
+				<a href="#quick-view" class="quick-view" role="button" data-prod="1457" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
 					</div>
 
 		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/prairie-artisan-ales-bourbon-barrel-aged-weekend-2024/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Prairie Artisan Ales &#8211; Bourbon Barrel Aged Weekend (2024)</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;22,50</bdi></span></span>
+			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/barreled-souls-brewing-company-wavy-daves/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Barreled Souls Brewing Company &#8211; Wavy Dave&#8217;s</a></p></div><div class="price-wrapper">
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;23,48</bdi></span></span>
 </div>		<p class="box-excerpt is-small">
-			Stout - Imperial / Double Pastry<BR>⭐4.41		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3695" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3695" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3695" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Prairie Artisan Ales - Bourbon Barrel Aged Weekend (2024)&ldquo;" rel="nofollow" data-success_message="&ldquo;Prairie Artisan Ales - Bourbon Barrel Aged Weekend (2024)&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3695" class="screen-reader-text">
-			</span>
-		</div>
-	</div>
-		</div>
-</div><div class="product-small col has-hover product type-product post-3682 status-publish first instock product_cat-barrel-aged product_cat-brouwerij product_cat-millpond-brewing product_cat-stout product_cat-verenigde-staten-landen product_tag-bourbon-barrel-aged product_tag-millpond-brewing product_tag-online-speciaalbier-bestellen has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
-	<div class="col-inner">
-	
-<div class="badge-container absolute left top z-1">
-
-</div>
-	<div class="product-small box ">
-		<div class="box-image">
-			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/millpond-brewing-tempered/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Millpond Brewing - Tempered" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/01/Millpond-Brewing-Tempered.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
-			</div>
-			<div class="image-tools is-small top right show-on-hover">
-						<div class="wishlist-icon">
-			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
-				<i class="icon-heart" aria-hidden="true"></i>			</button>
-			<div class="wishlist-popup dark">
-				
-<div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-3682 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="3682"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3682,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
->
-			
-			<!-- ADD TO WISHLIST -->
-			
-<div class="yith-wcwl-add-button">
-		<a
-		href="?add_to_wishlist=3682&#038;_wpnonce=2616ab8161"
-		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="3682"
-		data-product-type="simple"
-		data-original-product-id="0"
-		data-title="Toevoegen aan verlanglijst"
-		rel="nofollow"
-	>
-		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
-</svg>		<span>Toevoegen aan verlanglijst</span>
-	</a>
-</div>
-
-			<!-- COUNT TEXT -->
-			
-			</div>
-			</div>
-		</div>
-					</div>
-			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
-							</div>
-			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="3682" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
-					</div>
-
-		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/millpond-brewing-tempered/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Millpond Brewing &#8211; Tempered</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;46,99</bdi></span></span>
-</div>		<p class="box-excerpt is-small">
-			Barrel Aged - Stout - Imperial / Double<BR>⭐4.31		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3682" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3682" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3682" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Millpond Brewing - Tempered&ldquo;" rel="nofollow" data-success_message="&ldquo;Millpond Brewing - Tempered&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3682" class="screen-reader-text">
-			</span>
-		</div>
-	</div>
-		</div>
-</div><div class="product-small col has-hover product type-product post-4928 status-publish instock product_cat-barrel-aged product_cat-brouwerij product_cat-metanoia-brewing product_cat-roemenie product_cat-stout product_tag-barrel-aged product_tag-barrel-aged-stout product_tag-bier-online-bestellen product_tag-goedkoopspeciaalbier product_tag-metanoia-brewing product_tag-onlinespeciaalbier product_tag-vatgerijpt has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
-	<div class="col-inner">
-	
-<div class="badge-container absolute left top z-1">
-
-</div>
-	<div class="product-small box ">
-		<div class="box-image">
-			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/metanoia-brewing-m-v-modus-vivendi-sazerac-rye-ba/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Metanoia Brewing - M.V. - Modus Vivendi - Sazerac Rye BA-barrel age stout" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/05/Metanoia-Brewing-M.V.-Modus-Vivendi-Sazerac-Rye-BA.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
-			</div>
-			<div class="image-tools is-small top right show-on-hover">
-						<div class="wishlist-icon">
-			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
-				<i class="icon-heart" aria-hidden="true"></i>			</button>
-			<div class="wishlist-popup dark">
-				
-<div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-4928 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="4928"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:4928,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
->
-			
-			<!-- ADD TO WISHLIST -->
-			
-<div class="yith-wcwl-add-button">
-		<a
-		href="?add_to_wishlist=4928&#038;_wpnonce=2616ab8161"
-		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="4928"
-		data-product-type="simple"
-		data-original-product-id="0"
-		data-title="Toevoegen aan verlanglijst"
-		rel="nofollow"
-	>
-		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
-</svg>		<span>Toevoegen aan verlanglijst</span>
-	</a>
-</div>
-
-			<!-- COUNT TEXT -->
-			
-			</div>
-			</div>
-		</div>
-					</div>
-			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
-							</div>
-			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="4928" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
-					</div>
-
-		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/metanoia-brewing-m-v-modus-vivendi-sazerac-rye-ba/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Metanoia Brewing &#8211; M.V. &#8211; Modus Vivendi &#8211; Sazerac Rye BA</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;10,90</bdi></span></span>
-</div>		<p class="box-excerpt is-small">
-			Stout - Imperial / Double Pastry<BR>⭐4.17		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=4928" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_4928" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="4928" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Metanoia Brewing - M.V. - Modus Vivendi - Sazerac Rye BA&ldquo;" rel="nofollow" data-success_message="&ldquo;Metanoia Brewing - M.V. - Modus Vivendi - Sazerac Rye BA&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_4928" class="screen-reader-text">
-			</span>
-		</div>
-	</div>
-		</div>
-</div><div class="product-small col has-hover product type-product post-3643 status-publish instock product_cat-brouwerij product_cat-canada product_cat-le-ketch product_cat-stout product_tag-barrelaged product_tag-bieronline product_tag-le-ketch product_tag-onlinespeciaalbier product_tag-vatgerijpt has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
-	<div class="col-inner">
-	
-<div class="badge-container absolute left top z-1">
-
-</div>
-	<div class="product-small box ">
-		<div class="box-image">
-			<div class="image-none">
-				<a href="https://www.dehopwinkel.nl/product/le-ketch-ptit-tonneau/">
-					<img width="300" height="300" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20300%20300%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-300x300.jpg" class="lazy-load attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Le Ketch - P&#039;tit Tonneau" decoding="async" srcset="" data-srcset="https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-300x300.jpg 300w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-600x600.jpg 600w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-1024x1024.jpg 1024w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-768x768.jpg 768w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1-100x100.jpg 100w, https://www.dehopwinkel.nl/wp-content/uploads/2025/02/Le-Ketch-Ptit-Tonneau-1.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />				</a>
-			</div>
-			<div class="image-tools is-small top right show-on-hover">
-						<div class="wishlist-icon">
-			<button class="wishlist-button button is-outline circle icon" aria-label="Verlanglijst">
-				<i class="icon-heart" aria-hidden="true"></i>			</button>
-			<div class="wishlist-popup dark">
-				
-<div
-	class="yith-wcwl-add-to-wishlist add-to-wishlist-3643 yith-wcwl-add-to-wishlist--link-style wishlist-fragment on-first-load"
-	data-fragment-ref="3643"
-	data-fragment-options="{&quot;base_url&quot;:&quot;&quot;,&quot;product_id&quot;:3643,&quot;parent_product_id&quot;:0,&quot;product_type&quot;:&quot;simple&quot;,&quot;is_single&quot;:false,&quot;in_default_wishlist&quot;:false,&quot;show_view&quot;:false,&quot;browse_wishlist_text&quot;:&quot;Browse verlanglijst&quot;,&quot;already_in_wishslist_text&quot;:&quot;Het product is al toegevoegd aan uw verlanglijst!&quot;,&quot;product_added_text&quot;:&quot;Product toegevoegd!&quot;,&quot;available_multi_wishlist&quot;:false,&quot;disable_wishlist&quot;:false,&quot;show_count&quot;:false,&quot;ajax_loading&quot;:false,&quot;loop_position&quot;:&quot;after_add_to_cart&quot;,&quot;item&quot;:&quot;add_to_wishlist&quot;}"
->
-			
-			<!-- ADD TO WISHLIST -->
-			
-<div class="yith-wcwl-add-button">
-		<a
-		href="?add_to_wishlist=3643&#038;_wpnonce=2616ab8161"
-		class="add_to_wishlist single_add_to_wishlist"
-		data-product-id="3643"
-		data-product-type="simple"
-		data-original-product-id="0"
-		data-title="Toevoegen aan verlanglijst"
-		rel="nofollow"
-	>
-		<svg id="yith-wcwl-icon-heart-outline" class="yith-wcwl-icon-svg" fill="none" stroke-width="1.5" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"></path>
-</svg>		<span>Toevoegen aan verlanglijst</span>
-	</a>
-</div>
-
-			<!-- COUNT TEXT -->
-			
-			</div>
-			</div>
-		</div>
-					</div>
-			<div class="image-tools is-small hide-for-small bottom left show-on-hover">
-							</div>
-			<div class="image-tools grid-tools text-center hide-for-small bottom hover-slide-in show-on-hover">
-				<a href="#quick-view" class="quick-view" role="button" data-prod="3643" aria-haspopup="dialog" aria-expanded="false" data-flatsome-role-button>Snel bekijken</a>			</div>
-					</div>
-
-		<div class="box-text box-text-products text-center grid-style-2">
-			<div class="title-wrapper"><p class="name product-title woocommerce-loop-product__title"><a href="https://www.dehopwinkel.nl/product/le-ketch-ptit-tonneau/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Le Ketch &#8211; P&#8217;tit Tonneau &#8211; Acerum</a></p></div><div class="price-wrapper">
-	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&euro;</span>&nbsp;13,99</bdi></span></span>
-</div>		<p class="box-excerpt is-small">
-			Barrel Aged Stout- Imperial / Double<BR>⭐4.14		</p>
-		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=3643" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_3643" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="3643" data-product_sku="" aria-label="Toevoegen aan winkelwagen: &ldquo;Le Ketch - P&#039;tit Tonneau - Acerum&ldquo;" rel="nofollow" data-success_message="&ldquo;Le Ketch - P&#039;tit Tonneau - Acerum&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_3643" class="screen-reader-text">
+			Stout - Imperial / Double<BR>⭐4.22		</p>
+		<div class="add-to-cart-button"><a href="/product/bevog-brewery-kaia/?add-to-cart=1457" aria-describedby="woocommerce_loop_add_to_cart_link_describedby_1457" data-quantity="1" class="primary is-small mb-0 button product_type_simple add_to_cart_button ajax_add_to_cart is-flat" data-product_id="1457" data-product_sku="DH-53" aria-label="Toevoegen aan winkelwagen: &ldquo;Barreled Souls Brewing Company - Wavy Dave&#039;s&ldquo;" rel="nofollow" data-success_message="&ldquo;Barreled Souls Brewing Company - Wavy Dave&#039;s&rdquo; is toegevoegd aan je winkelwagen" role="button">Toevoegen aan winkelwagen</a></div>	<span id="woocommerce_loop_add_to_cart_link_describedby_1457" class="screen-reader-text">
 			</span>
 		</div>
 	</div>
@@ -2359,7 +2363,7 @@ p.demo_store {
 						<label class="woocommerce-form__label woocommerce-form__label-for-checkbox woocommerce-form-login__rememberme">
 							<input class="woocommerce-form__input woocommerce-form__input-checkbox" name="rememberme" type="checkbox" id="rememberme" value="forever" /> <span>Onthouden</span>
 						</label>
-						<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="5081144f27" /><input type="hidden" name="_wp_http_referer" value="/product/bevog-brewery-kaia/" />						<button type="submit" class="woocommerce-button button woocommerce-form-login__submit" name="login" value="Login">Login</button>
+						<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="305705f617" /><input type="hidden" name="_wp_http_referer" value="/product/bevog-brewery-kaia/" />						<button type="submit" class="woocommerce-button button woocommerce-form-login__submit" name="login" value="Login">Login</button>
 					</p>
 					<p class="woocommerce-LostPassword lost_password">
 						<a href="https://www.dehopwinkel.nl/mijn-account/lost-password/">Je wachtwoord vergeten?</a>
@@ -2385,10 +2389,10 @@ p.demo_store {
 	<form class="cart" action="https://www.dehopwinkel.nl/product/bevog-brewery-kaia/" method="post" enctype='multipart/form-data'>
 		
 			<div class="ux-quantity quantity buttons_added">
-		<input type="button" value="-" class="ux-quantity__button ux-quantity__button--minus button minus is-form" aria-label="Aantal met BEVOG Brewery - KAIA verlagen">				<label class="screen-reader-text" for="quantity_6b19803559127">BEVOG Brewery - KAIA aantal</label>
+		<input type="button" value="-" class="ux-quantity__button ux-quantity__button--minus button minus is-form" aria-label="Aantal met BEVOG Brewery - KAIA verlagen">				<label class="screen-reader-text" for="quantity_6b19fbc740e8b">BEVOG Brewery - KAIA aantal</label>
 		<input
 			type="number"
-						id="quantity_6b19803559127"
+						id="quantity_6b19fbc740e8b"
 			class="input-text qty text"
 			name="quantity"
 			value="1"
@@ -2410,7 +2414,7 @@ p.demo_store {
 			</div>
 		</div>
 	</div>
-	<script type="application/ld+json">{"@context":"https://schema.org/","@graph":[{"@context":"https://schema.org/","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"name":"Home","@id":"https://www.dehopwinkel.nl"}},{"@type":"ListItem","position":2,"item":{"name":"Landen","@id":"https://www.dehopwinkel.nl/product-categorie/landen/"}},{"@type":"ListItem","position":3,"item":{"name":"Oostenrijk","@id":"https://www.dehopwinkel.nl/product-categorie/landen/oostenrijk/"}},{"@type":"ListItem","position":4,"item":{"name":"BEVOG Brewery &amp;#8211; KAIA","@id":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/"}}]},{"@context":"https://schema.org/","@type":"Product","@id":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/#product","name":"BEVOG Brewery - KAIA","url":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/","description":"Barrel Aged/Stout - Imperial / Double\u2b50nog geen score","image":"https://www.dehopwinkel.nl/wp-content/uploads/2026/12/Bevog-Brewery-Kaia.jpg","sku":9960,"offers":[{"@type":"Offer","priceSpecification":[{"@type":"UnitPriceSpecification","price":"13.35","priceCurrency":"EUR","validThrough":"2027-12-31","valueAddedTaxIncluded":true}],"priceValidUntil":"2027-12-31","availability":"https://schema.org/InStock","url":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/","seller":{"@type":"Organization","name":"De Hopwinkel","url":"https://www.dehopwinkel.nl"},"price":"13.35","priceCurrency":"EUR"}]}]}</script>
+	<script type="application/ld+json">{"@context":"https://schema.org/","@graph":[{"@context":"https://schema.org/","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"name":"Home","@id":"https://www.dehopwinkel.nl"}},{"@type":"ListItem","position":2,"item":{"name":"Landen","@id":"https://www.dehopwinkel.nl/product-categorie/landen/"}},{"@type":"ListItem","position":3,"item":{"name":"Oostenrijk","@id":"https://www.dehopwinkel.nl/product-categorie/landen/oostenrijk/"}},{"@type":"ListItem","position":4,"item":{"name":"BEVOG Brewery &amp;#8211; KAIA","@id":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/"}}]},{"@context":"https://schema.org/","@type":"Product","@id":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/#product","name":"BEVOG Brewery - KAIA","url":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/","description":"Barrel Aged/Stout - Imperial / Double\u2b50nog geen score","image":"https://www.dehopwinkel.nl/wp-content/uploads/2026/12/Bevog-Brewery-Kaia.jpg","sku":9960,"offers":[{"@type":"Offer","priceSpecification":[{"@type":"UnitPriceSpecification","price":"13.35","priceCurrency":"EUR","validThrough":"2027-12-31","valueAddedTaxIncluded":true}],"priceValidUntil":"2027-12-31","availability":"https://schema.org/InStock","url":"https://www.dehopwinkel.nl/product/bevog-brewery-kaia/","seller":{"@type":"Organization","name":"De Hopwinkel","url":"https://www.dehopwinkel.nl"},"price":"13.35","priceCurrency":"EUR"}],"gtin13":"9120053284934"}]}</script>
 <div class="joinchat joinchat--right joinchat--dark-auto joinchat--btn" data-settings='{"telephone":"31617647350","mobile_only":false,"button_delay":3,"whatsapp_web":true,"qr":true,"message_views":2,"message_delay":10,"message_badge":false,"message_send":"Hallo Hopwinkel, Ik wil graag toegevoegd worden aan de speciaalbier Whatsapp groep.","tracking_url":"https://www.dehopwinkel.nl/wp-json/joinchat/v1/track-click","message_hash":""}' hidden>
 	<div class="joinchat__button" role="button" tabindex="0" aria-label="Toegang tot speciale Whatsapp groep WhatsApp contact">
 									<div class="joinchat__tooltip" aria-hidden="true"><div>Toegang tot speciale Whatsapp groep</div></div>
@@ -2514,7 +2518,7 @@ var flatsomeVars = {"theme":{"version":"3.20.13"},"ajaxurl":"https://www.dehopwi
 <script id="flatsome-instant-page-js" src="https://www.dehopwinkel.nl/wp-content/themes/flatsome/inc/extensions/flatsome-instant-page/flatsome-instant-page.js?ver=1.2.1"></script>
 <script id="flatsome-live-search-js" src="https://www.dehopwinkel.nl/wp-content/themes/flatsome/assets/js/extensions/flatsome-live-search.js?ver=3.20.13"></script>
 <script data-wp-strategy="defer" defer fetchpriority="low" id="joinchat-qr-js" src="https://www.dehopwinkel.nl/wp-content/plugins/creame-whatsapp-me/public/js/qr-creator.min.js?ver=1.0.0"></script>
-<script data-wp-strategy="defer" defer fetchpriority="low" id="joinchat-js" src="https://www.dehopwinkel.nl/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.4.5"></script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="joinchat-js" src="https://www.dehopwinkel.nl/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.4.6"></script>
 <script id="sourcebuster-js-js" src="https://www.dehopwinkel.nl/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.1"></script>
 <script id="wc-order-attribution-js-extra">
 var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
@@ -2530,16 +2534,16 @@ var age_gate = {"cookieDomain":"","cookieName":"age_gate","age":"18","css":"v3",
 var smushLazyLoadOptions = {"autoResizingEnabled":false,"autoResizeOptions":{"precision":5,"skipAutoWidth":true,"cdnBaseURL":""}};
 //# sourceURL=smush-lazy-load-js-before
 </script>
-<script id="smush-lazy-load-js" src="https://www.dehopwinkel.nl/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=4.3.7"></script>
+<script id="smush-lazy-load-js" src="https://www.dehopwinkel.nl/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=4.4.1"></script>
 <script id="flatsome-lazy-js" src="https://www.dehopwinkel.nl/wp-content/themes/flatsome/inc/extensions/flatsome-lazy-load/flatsome-lazy-load.js?ver=3.20.13"></script>
 <script id="flatsome-theme-woocommerce-js-js" src="https://www.dehopwinkel.nl/wp-content/themes/flatsome/assets/js/woocommerce.js?ver=d51264e1e2fe5621ce51"></script>
 <script id="cwginstock_js-js-extra">
-var cwginstock = {"ajax_url":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php","current_lang":"","default_ajax_url":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php","popup_design":"sweetalert","popup_close_label":"Close","security":"3d4a8f7a25","user_id":"0","security_error":"Something went wrong, please try after sometime","empty_name":"Vul je naam in.","empty_quantity":"Vul het gewenste aantal tickets in.","empty_email":"Vul je e-mailadres in.","invalid_email":"Vul een geldig e-mailadres in.","is_popup":"no","phone_field":"2","phone_field_error":["Please enter valid Phone Number","Please enter valid Phone Number","Phone number is too short","Phone number is too long","Please enter valid Phone Number"],"is_phone_field_optional":"2","is_quantity_field_optional":"2","hide_country_placeholder":"2","default_country_code":"","custom_country_placeholder":"","get_bot_type":"recaptcha","enable_recaptcha":"2","recaptcha_site_key":"","enable_recaptcha_verify":"2","recaptcha_secret_present":"no","is_v3_recaptcha":"no","enable_turnstile":"2","turnstile_site_key":"","is_iagree_enable":"1","iagree_error":"Je kunt je nog niet inschrijven. Geef hierboven eerst akkoord voor het gebruik van je gegevens."};
+var cwginstock = {"ajax_url":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php","current_lang":"","default_ajax_url":"https://www.dehopwinkel.nl/wp-admin/admin-ajax.php","popup_design":"sweetalert","popup_close_label":"Close","security":"c478d9c9a8","user_id":"0","security_error":"Something went wrong, please try after sometime","empty_name":"Vul je naam in.","empty_quantity":"Vul het gewenste aantal tickets in.","empty_email":"Vul je e-mailadres in.","invalid_email":"Vul een geldig e-mailadres in.","is_popup":"no","phone_field":"2","phone_field_error":["Please enter valid Phone Number","Please enter valid Phone Number","Phone number is too short","Phone number is too long","Please enter valid Phone Number"],"is_phone_field_optional":"2","is_quantity_field_optional":"2","hide_country_placeholder":"2","default_country_code":"","custom_country_placeholder":"","get_bot_type":"recaptcha","enable_recaptcha":"2","recaptcha_site_key":"","enable_recaptcha_verify":"2","recaptcha_secret_present":"no","is_v3_recaptcha":"no","enable_turnstile":"2","turnstile_site_key":"","is_iagree_enable":"1","iagree_error":"Je kunt je nog niet inschrijven. Geef hierboven eerst akkoord voor het gebruik van je gegevens."};
 //# sourceURL=cwginstock_js-js-extra
 </script>
-<script id="cwginstock_js-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/frontend-dev.min.js?ver=1796429729"></script>
-<script id="sweetalert2-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/sweetalert2.min.js?ver=7.5.9"></script>
-<script id="cwginstock_popup-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/cwg-popup.min.js?ver=1796429729"></script>
+<script id="cwginstock_js-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/frontend-dev.min.js?ver=1796861779"></script>
+<script id="sweetalert2-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/sweetalert2.min.js?ver=7.5.10"></script>
+<script id="cwginstock_popup-js" src="https://www.dehopwinkel.nl/wp-content/plugins/back-in-stock-notifier-for-woocommerce/assets/js/cwg-popup.min.js?ver=1796861779"></script>
 <script id="cmplz-cookiebanner-js-extra">
 var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"0","banner_version":"42","version":"7.5.9","store_consent":"","do_not_track_enabled":"1","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://www.dehopwinkel.nl/wp-json/complianz/v1/","locale":"lang=nl&locale=nl_NL","set_cookies_on_root":"1","cookie_domain":"www.dehopwinkel.nl","current_policy_id":"22","cookie_path":"/","categories":{"statistics":"statistieken","marketing":"marketing"},"tcf_active":"","placeholdertext":"Klik om {category} cookies te accepteren en deze inhoud in te schakelen","css_file":"https://www.dehopwinkel.nl/wp-content/uploads/complianz/css/banner-1-optin.css?v=42","page_links":{"eu":{"cookie-statement":{"title":"Cookiebeleid ","url":"https://www.dehopwinkel.nl/cookiebeleid-eu/"},"privacy-statement":{"title":"Privacyverklaring","url":"https://www.dehopwinkel.nl/wp-content/uploads/2024/04/Privacyverklaring-AVG-De-Hopwinkel2024.pdf"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Klik om {category} cookies te accepteren en deze inhoud in te schakelen","iapi_nav":"fallback","is_cookiepolicy_page":""};
 //# sourceURL=cmplz-cookiebanner-js-extra
@@ -2553,19 +2557,19 @@ var wc_cart_fragments_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_u
 <script id="jquery-selectBox-js" src="https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/js/jquery.selectBox.min.js?ver=1.2.0"></script>
 <script data-wp-strategy="defer" id="wc-prettyPhoto-js" src="//www.dehopwinkel.nl/wp-content/plugins/woocommerce/assets/js/prettyPhoto/jquery.prettyPhoto.min.js?ver=3.1.6"></script>
 <script id="jquery-yith-wcwl-js-extra">
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
-var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"2616ab8161","remove_from_wishlist_nonce":"a7d069e259","reload_wishlist_and_adding_elem_nonce":"489cf4b088","load_mobile_nonce":"214289b285","delete_item_nonce":"3cae16d9e3","save_title_nonce":"d116eecf47","save_privacy_nonce":"c0749115ed","load_fragments_nonce":"23a0867f75"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"f092c3ab-ba97-4073-8b66-5a0f79920480"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
+var yith_wcwl_l10n = {"ajax_url":"/wp-admin/admin-ajax.php","redirect_to_cart":"no","yith_wcwl_button_position":"after_add_to_cart","multi_wishlist":"","hide_add_button":"1","enable_ajax_loading":"","ajax_loader_url":"https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/images/ajax-loader-alt.svg","remove_from_wishlist_after_add_to_cart":"1","is_wishlist_responsive":"1","time_to_close_prettyphoto":"3000","fragments_index_glue":".","reload_on_found_variation":"1","mobile_media_query":"768","labels":{"cookie_disabled":"Deze optie is alleen beschikbaar als cookies in je browser zijn ingeschakeld.","added_to_cart_message":"\u003Cdiv class=\"woocommerce-notices-wrapper\"\u003E\u003Cdiv class=\"woocommerce-message\" role=\"alert\"\u003EProduct succesvol toegevoegd aan winkelwagen\u003C/div\u003E\u003C/div\u003E"},"actions":{"add_to_wishlist_action":"add_to_wishlist","remove_from_wishlist_action":"remove_from_wishlist","reload_wishlist_and_adding_elem_action":"reload_wishlist_and_adding_elem","load_mobile_action":"load_mobile","delete_item_action":"delete_item","save_title_action":"save_title","save_privacy_action":"save_privacy","load_fragments":"load_fragments"},"nonce":{"add_to_wishlist_nonce":"ba1eab3643","remove_from_wishlist_nonce":"7221205773","reload_wishlist_and_adding_elem_nonce":"cd27df7568","load_mobile_nonce":"f4732c6356","delete_item_nonce":"af794534b9","save_title_nonce":"2bb63b1b62","save_privacy_nonce":"62af84414a","load_fragments_nonce":"667e459d93"},"redirect_after_ask_estimate":"","ask_estimate_redirect_url":"https://www.dehopwinkel.nl","popup_marker":"531d993a-fafe-42d8-8da8-3a1352109263"};
 //# sourceURL=jquery-yith-wcwl-js-extra
 </script>
 <script id="jquery-yith-wcwl-js" src="https://www.dehopwinkel.nl/wp-content/plugins/yith-woocommerce-wishlist/assets/js/jquery.yith-wcwl.min.js?ver=4.21.1"></script>
@@ -2587,7 +2591,7 @@ var wcPayFrontendTracks = [{"event":"product_page_view","properties":{"theme_typ
 //# sourceURL=wcpay-frontend-tracks-js-extra
 </script>
 <script id="wcpay-frontend-tracks-js-before">
-			var wcpayConfig = wcpayConfig || JSON.parse( decodeURIComponent( '%7B%22publishableKey%22%3Anull%2C%22testMode%22%3Afalse%2C%22accountId%22%3Anull%2C%22ajaxUrl%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-admin%5C%2Fadmin-ajax.php%22%2C%22wcAjaxUrl%22%3A%22%5C%2F%3Fwc-ajax%3D%25%25endpoint%25%25%22%2C%22createSetupIntentNonce%22%3A%22fdb9cffbe6%22%2C%22initWooPayNonce%22%3A%2242cdfd0225%22%2C%22genericErrorMessage%22%3A%22Er%20is%20een%20probleem%20opgetreden%20bij%20het%20verwerken%20van%20de%20betaling.%20Controleer%20je%20inbox%20en%20laad%20de%20pagina%20opnieuw%20om%20het%20nogmaals%20te%20proberen.%22%2C%22fraudServices%22%3A%7B%22stripe%22%3A%5B%5D%2C%22sift%22%3A%7B%22beacon_key%22%3A%221d81b5c86a%22%2C%22user_id%22%3A%22%22%2C%22session_id%22%3A%22st_9sypI2HWaanSFndtGAKZb8wq%3Azyf._t_c176f7cfca5731e0d00bd33042cb62%22%7D%7D%2C%22features%22%3A%5B%22products%22%2C%22refunds%22%2C%22tokenization%22%2C%22add_payment_method%22%5D%2C%22forceNetworkSavedCards%22%3Afalse%2C%22locale%22%3A%22nl%22%2C%22isPreview%22%3Afalse%2C%22isSavedCardsEnabled%22%3Atrue%2C%22isWooPayEnabled%22%3Afalse%2C%22isWoopayExpressCheckoutEnabled%22%3Afalse%2C%22isWoopayFirstPartyAuthEnabled%22%3Afalse%2C%22isWooPayEmailInputEnabled%22%3Atrue%2C%22isWooPayDirectCheckoutEnabled%22%3Afalse%2C%22isWooPayGlobalThemeSupportEnabled%22%3Afalse%2C%22isShortcodeCheckout%22%3Afalse%2C%22woopayHost%22%3A%22https%3A%5C%2F%5C%2Fpay.woo.com%22%2C%22platformTrackerNonce%22%3A%22945bffacc5%22%2C%22accountIdForIntentConfirmation%22%3A%22%22%2C%22wcpayVersionNumber%22%3A%2211.3.0%22%2C%22woopaySignatureNonce%22%3A%22fc840fac1b%22%2C%22woopaySessionNonce%22%3A%22c6c3cf3a24%22%2C%22woopaySaveUserNonce%22%3A%224a37e29bad%22%2C%22woopayMerchantId%22%3A240797254%2C%22icon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22woopayMinimumSessionData%22%3A%7B%22blog_id%22%3A240797254%2C%22data%22%3A%7B%22session%22%3A%22AnHfiXNGwW95FgloFd%5C%2FpKT9Bs6CASydxTf3SP0Ow60cD6%2BzXahcGS1SljGBm%5C%2F7fInBGdSbgrEyK%5C%2FxqgdU2z69DiF5HOsmeWBRPzBb6Iw%2BnpaSgQff9ViqK5u2pf4Rl2cis98H0nRyWvl8HcBK8gn%5C%2F2Qw6OWZ0Se%5C%2FqODKQ2W6sFr8HRNNUd6ShtKD26bIC4RBG9wzNolPMMjOYHG5Bu1S54XMtnkoZmxlLZ%5C%2FP2j0ywWeMyqfpFN6OU6ycv7Oe7Z%2BapV%2BwyPxzHoQEj%2BBfG6SFefU6H4oioSfH%2BWVQJPWahbmPdF0abfL5JYBof%2BmIfUllztxvS%5C%2F3bEl3EdcmzgjI0dZvzgE3Qf0hYlSmWpQzRk1fjgpzyH%5C%2FgAF7sI3iit3GKz25n92V6rfebI24ewORVqK6iApBFmwl%5C%2FmhnMAAv7y59in2F81KGwnNZE%2Bq%5C%2Fj1n0co84KVj7PYD3uu%2Ba0HaNAsBT8QqHWaVWwKV7jntToT%5C%2FiVbMoWVe5tO9mV1mCE82eiNlIEWPKzuAtFIpIAZf8MPPpTOMabZDtZgI67TE07dWcv6pSphJ1zVFLb89UQINqVY%22%2C%22iv%22%3A%222AH5pYJLr8Q%5C%2FcwPzI1QFDQ%3D%3D%22%2C%22hash%22%3A%22OWEyMzNmMTI2NDE3OTUzYjhiYWM2MjBlNWEwZTY3YTM1N2I1MDBmZmNhNjViMDE0ZWUxNDliYzJlNmY3ZWE4Zg%3D%3D%22%7D%7D%2C%22gatewayId%22%3A%22woocommerce_payments%22%2C%22isCheckout%22%3Afalse%2C%22paymentMethodsConfig%22%3A%7B%22card%22%3A%7B%22isReusable%22%3Atrue%2C%22isBnpl%22%3Afalse%2C%22isExpressCheckout%22%3Afalse%2C%22title%22%3A%22Kaart%22%2C%22icon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22darkIcon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22showSaveOption%22%3Atrue%2C%22countries%22%3A%5B%5D%2C%22gatewayId%22%3A%22woocommerce_payments%22%2C%22testingInstructions%22%3A%22Gebruik%20testkaart%20%3Cbutton%20type%3D%5C%22button%5C%22%20class%3D%5C%22js-woopayments-copy-test-number%5C%22%20aria-label%3D%5C%22Klik%20om%20het%20testnummer%20naar%20het%20klembord%20te%20kopi%5Cu00ebren%5C%22%20title%3D%5C%22Kopieer%20naar%20klembord%5C%22%3E%3Ci%3E%3C%5C%2Fi%3E%3Cspan%3E4242%204242%204242%204242%3C%5C%2Fbutton%3E%20of%20raadpleeg%20onze%20%3Ca%20href%3D%5C%22https%3A%5C%2F%5C%2Fwoocommerce.com%5C%2Fdocument%5C%2Fwoopayments%5C%2Ftesting-and-troubleshooting%5C%2Ftesting%5C%2F%23test-cards%5C%22%20target%3D%5C%22_blank%5C%22%3Etesthandleiding%3C%5C%2Fa%3E.%22%2C%22forceNetworkSavedCards%22%3Afalse%7D%7D%2C%22cartContainsSubscription%22%3Afalse%2C%22currency%22%3A%22EUR%22%2C%22stylesCacheVersion%22%3A%224cccaee14a5ad540e836f16d0dd5df2e%22%2C%22cartTotal%22%3A0%2C%22enabledBillingFields%22%3A%7B%22billing_first_name%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_last_name%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_company%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_country%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_address_1%22%3A%7B%22required%22%3A1%7D%2C%22billing_street_name%22%3A%7B%22required%22%3A0%7D%2C%22billing_house_number%22%3A%7B%22required%22%3A0%7D%2C%22billing_house_number_suffix%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_city%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_state%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_postcode%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_phone%22%3A%7B%22required%22%3A1%7D%2C%22billing_email%22%3A%7B%22required%22%3Atrue%7D%7D%2C%22storeCountry%22%3A%22NL%22%2C%22isExpressCheckoutInPaymentMethodsEnabled%22%3Afalse%2C%22isShopperTrackingEnabled%22%3Afalse%2C%22isMultiCurrencyEnabled%22%3Atrue%7D' ) );
+			var wcpayConfig = wcpayConfig || JSON.parse( decodeURIComponent( '%7B%22publishableKey%22%3Anull%2C%22testMode%22%3Afalse%2C%22accountId%22%3Anull%2C%22ajaxUrl%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-admin%5C%2Fadmin-ajax.php%22%2C%22wcAjaxUrl%22%3A%22%5C%2F%3Fwc-ajax%3D%25%25endpoint%25%25%22%2C%22createSetupIntentNonce%22%3A%22c0d04c4053%22%2C%22initWooPayNonce%22%3A%225d952ac20e%22%2C%22genericErrorMessage%22%3A%22Er%20is%20een%20probleem%20opgetreden%20bij%20het%20verwerken%20van%20de%20betaling.%20Controleer%20je%20e-mail%20inbox%20en%20vernieuw%20de%20pagina%20om%20het%20opnieuw%20te%20proberen.%22%2C%22fraudServices%22%3A%7B%22stripe%22%3A%5B%5D%2C%22sift%22%3A%7B%22beacon_key%22%3A%221d81b5c86a%22%2C%22user_id%22%3A%22%22%2C%22session_id%22%3A%22st_9sypI2HWaanSFndtGAKZb8wq%3Azyf._t_2ce87b632053cc0b4a5468b9ebcac7%22%7D%7D%2C%22features%22%3A%5B%22products%22%2C%22refunds%22%2C%22tokenization%22%2C%22add_payment_method%22%5D%2C%22forceNetworkSavedCards%22%3Afalse%2C%22locale%22%3A%22nl%22%2C%22isPreview%22%3Afalse%2C%22isSavedCardsEnabled%22%3Atrue%2C%22isWooPayEnabled%22%3Afalse%2C%22isWoopayExpressCheckoutEnabled%22%3Afalse%2C%22isWoopayFirstPartyAuthEnabled%22%3Afalse%2C%22isWooPayEmailInputEnabled%22%3Atrue%2C%22isWooPayDirectCheckoutEnabled%22%3Afalse%2C%22isWooPayGlobalThemeSupportEnabled%22%3Afalse%2C%22isShortcodeCheckout%22%3Afalse%2C%22woopayHost%22%3A%22https%3A%5C%2F%5C%2Fpay.woo.com%22%2C%22platformTrackerNonce%22%3A%228ed31e4ce6%22%2C%22accountIdForIntentConfirmation%22%3A%22%22%2C%22wcpayVersionNumber%22%3A%2211.3.0%22%2C%22woopaySignatureNonce%22%3A%22892719f80d%22%2C%22woopaySessionNonce%22%3A%22d1b2a76291%22%2C%22woopaySaveUserNonce%22%3A%22388e05ce82%22%2C%22woopayMerchantId%22%3A240797254%2C%22icon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22woopayMinimumSessionData%22%3A%7B%22blog_id%22%3A240797254%2C%22data%22%3A%7B%22session%22%3A%22m6bj3UqFZmYWCo5vrqJZRXLuUKJaStHiNHHXHNMHvXr%5C%2FgAvo9%2Bl020uKI%2BtS7040e2YMlRR9MGt96AASE%5C%2F6xmn2XTgkO2fZDWgvTeX5U8NIluJ1V9B8LKKPVVpdtRPAPL4HI0OOKeTJmJJYhNR5jmmmBUWCBOjOn%2BT79Hrv%2Bh%2BY9vgh%2BeJFOK4lW4INwHf3wb9ej%2BrEZngZ56gNi1DI4l4xA1XijkDnv%2BjjryyydmiHHLEzoj0cxkHFurD7ailWK6NzrWTuZFF3ZXbNU40Rs1hsIUI6w%2B3w9e66aYavwm5TH0bEg1b9ZQv%2Bl7Qb8EH1Accc5fQBD2nuEl4j6h%2B2H%5C%2FE2lrHYbZHMpgBbd86LkNwmk4HjxYnAN1uYeQCdJJ1hmldKbqdf6mim3neXas5XiKdRNby%5C%2FFk9X3j%5C%2FpW6C5d3%5C%2F5%2BzTyLLiJpTh8xMPegWuH%5C%2FdnV5KfVbQpBkAy5DVxPaQ5rGDXuKT8PJKarlMR8d4JVqrdvNRuzxDILGNY%5C%2Feaao2fVGJHMJQriCfek%2B6sZ8fXfpiZQraaKbro177miCUyWBaeypEhwiRQZZlZKor9ujG%22%2C%22iv%22%3A%22CSZhxI3EaVBQmYuRJ08lng%3D%3D%22%2C%22hash%22%3A%22ZjcwYTZmMTUxYmQyMzBkN2E0ZmNjNzJhZTc3NTllYzk2N2ZkYmMxYmE5ZGQzZjBhZmJkYmFkOGY3YTU4YzU5Ng%3D%3D%22%7D%7D%2C%22gatewayId%22%3A%22woocommerce_payments%22%2C%22isCheckout%22%3Afalse%2C%22paymentMethodsConfig%22%3A%7B%22card%22%3A%7B%22isReusable%22%3Atrue%2C%22isBnpl%22%3Afalse%2C%22isExpressCheckout%22%3Afalse%2C%22title%22%3A%22Kaart%22%2C%22icon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22darkIcon%22%3A%22https%3A%5C%2F%5C%2Fwww.dehopwinkel.nl%5C%2Fwp-content%5C%2Fplugins%5C%2Fwoocommerce-payments%5C%2Fassets%5C%2Fimages%5C%2Fpayment-methods%5C%2Fgeneric-card.svg%22%2C%22showSaveOption%22%3Atrue%2C%22countries%22%3A%5B%5D%2C%22gatewayId%22%3A%22woocommerce_payments%22%2C%22testingInstructions%22%3A%22Gebruik%20testkaart%20%3Cbutton%20type%3D%5C%22button%5C%22%20class%3D%5C%22js-woopayments-copy-test-number%5C%22%20aria-label%3D%5C%22Klik%20om%20het%20testnummer%20naar%20het%20klembord%20te%20kopi%5Cu00ebren%5C%22%20title%3D%5C%22Kopieer%20naar%20klembord%5C%22%3E%3Ci%3E%3C%5C%2Fi%3E%3Cspan%3E4242%204242%204242%204242%3C%5C%2Fbutton%3E%20of%20raadpleeg%20onze%20%3Ca%20href%3D%5C%22https%3A%5C%2F%5C%2Fwoocommerce.com%5C%2Fdocument%5C%2Fwoopayments%5C%2Ftesting-and-troubleshooting%5C%2Ftesting%5C%2F%23test-cards%5C%22%20target%3D%5C%22_blank%5C%22%3E%20testgids%3C%5C%2Fa%3E.%22%2C%22forceNetworkSavedCards%22%3Afalse%7D%7D%2C%22cartContainsSubscription%22%3Afalse%2C%22currency%22%3A%22EUR%22%2C%22stylesCacheVersion%22%3A%224cccaee14a5ad540e836f16d0dd5df2e%22%2C%22cartTotal%22%3A0%2C%22enabledBillingFields%22%3A%7B%22billing_first_name%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_last_name%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_company%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_country%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_address_1%22%3A%7B%22required%22%3A1%7D%2C%22billing_street_name%22%3A%7B%22required%22%3A0%7D%2C%22billing_house_number%22%3A%7B%22required%22%3A0%7D%2C%22billing_house_number_suffix%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_city%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_state%22%3A%7B%22required%22%3Afalse%7D%2C%22billing_postcode%22%3A%7B%22required%22%3Atrue%7D%2C%22billing_phone%22%3A%7B%22required%22%3A1%7D%2C%22billing_email%22%3A%7B%22required%22%3Atrue%7D%7D%2C%22storeCountry%22%3A%22NL%22%2C%22isExpressCheckoutInPaymentMethodsEnabled%22%3Afalse%2C%22isShopperTrackingEnabled%22%3Afalse%2C%22isMultiCurrencyEnabled%22%3Atrue%7D' ) );
 			
 //# sourceURL=wcpay-frontend-tracks-js-before
 </script>
@@ -2597,7 +2601,7 @@ var wcpa_front = {"api_nonce":null,"root":"https://www.dehopwinkel.nl/wp-json/wc
 //# sourceURL=wcpa-front-js-extra
 </script>
 <script id="wcpa-front-js" src="https://www.dehopwinkel.nl/wp-content/plugins/woo-custom-product-addons/assets/js/front-end.js?ver=3.1.13"></script>
-<link rel='stylesheet' id='joinchat-css' href='https://www.dehopwinkel.nl/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.4.5' media='all' />
+<link rel='stylesheet' id='joinchat-css' href='https://www.dehopwinkel.nl/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.4.6' media='all' />
 
 </body>
 </html>
