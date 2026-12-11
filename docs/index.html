@@ -117,7 +117,7 @@ body.toon-ppl .ppl { display:inline; }
 </style></head>
 <body>
 <header><h1>&#127866; Bieroverzicht</h1>
-<div class="sub">Bijgewerkt: 11-12-2026 04:18 &middot; score &ge; 4.00 of onbekend &middot; scraper v69
+<div class="sub">Bijgewerkt: 11-12-2026 08:52 &middot; score &ge; 4.00 of onbekend &middot; scraper v69
 <br>&#128994; 42 al gehad &middot; &#128993; 45 in voorraad &middot; 25 R / 20 H&amp;R</div>
 <div class="acties">
   <button class="knop" id="verversknop" onclick="ververs()">&#8635; Ververs nu</button>
@@ -131,7 +131,7 @@ body.toon-ppl .ppl { display:inline; }
 </div></header>
 
 <div class="plakbalk">
-<div class="tabs"><button data-key="alles" data-label="&#9733; Alles" onclick="showTab('alles')">&#9733; Alles</button><button class="active" data-key="debiersalon" data-label="De Biersalon¹" onclick="showTab('debiersalon')">De Biersalon¹ (620)</button><button class="" data-key="bierschuur" data-label="De Bierschuur⁴" onclick="showTab('bierschuur')">De Bierschuur⁴ (285)</button><button class="" data-key="bierloods22" data-label="Bierloods22¹" onclick="showTab('bierloods22')">Bierloods22¹ (179)</button><button class="" data-key="dehopwinkel" data-label="De Hopwinkel²" onclick="showTab('dehopwinkel')">De Hopwinkel² (187)</button><button class="" data-key="hopsandhopes" data-label="Hops &amp; Hopes¹" onclick="showTab('hopsandhopes')">Hops &amp; Hopes¹ (274)</button><button class="" data-key="vershoek" data-label="De Vershoek⁴" onclick="showTab('vershoek')">De Vershoek⁴ (172)</button><button class="" data-key="beerdudes" data-label="Beer Dudes⁵" onclick="showTab('beerdudes')">Beer Dudes⁵ (136)</button><button class="" data-key="hoppenaar" data-label="De Hoppenaar²" onclick="showTab('hoppenaar')">De Hoppenaar² (347)</button><button class="" data-key="bierbrigadier" data-label="Bierbrigadier³" onclick="showTab('bierbrigadier')">Bierbrigadier³ (183)</button><button class="" data-key="drankgigant" data-label="Drankgigant²" onclick="showTab('drankgigant')">Drankgigant² (73)</button></div>
+<div class="tabs"><button data-key="alles" data-label="&#9733; Alles" onclick="showTab('alles')">&#9733; Alles</button><button class="active" data-key="debiersalon" data-label="De Biersalon¹" onclick="showTab('debiersalon')">De Biersalon¹ (619)</button><button class="" data-key="bierschuur" data-label="De Bierschuur⁴" onclick="showTab('bierschuur')">De Bierschuur⁴ (285)</button><button class="" data-key="bierloods22" data-label="Bierloods22¹" onclick="showTab('bierloods22')">Bierloods22¹ (179)</button><button class="" data-key="dehopwinkel" data-label="De Hopwinkel²" onclick="showTab('dehopwinkel')">De Hopwinkel² (187)</button><button class="" data-key="hopsandhopes" data-label="Hops &amp; Hopes¹" onclick="showTab('hopsandhopes')">Hops &amp; Hopes¹ (274)</button><button class="" data-key="vershoek" data-label="De Vershoek⁴" onclick="showTab('vershoek')">De Vershoek⁴ (172)</button><button class="" data-key="beerdudes" data-label="Beer Dudes⁵" onclick="showTab('beerdudes')">Beer Dudes⁵ (136)</button><button class="" data-key="hoppenaar" data-label="De Hoppenaar²" onclick="showTab('hoppenaar')">De Hoppenaar² (347)</button><button class="" data-key="bierbrigadier" data-label="Bierbrigadier³" onclick="showTab('bierbrigadier')">Bierbrigadier³ (183)</button><button class="" data-key="drankgigant" data-label="Drankgigant²" onclick="showTab('drankgigant')">Drankgigant² (73)</button></div>
 <div class="toolbar">
   <input id="zoek" type="search" placeholder="Zoek op naam, brouwerij of stijl&hellip;"
          oninput="pasFiltersToe()">
@@ -140,7 +140,7 @@ body.toon-ppl .ppl { display:inline; }
 
 <div class="paneel" id="legendapaneel">
   <h4>Legenda: waar komen de gegevens vandaan?</h4>
-  <p class="mini">Het kleine cijfer achter elke shopnaam verwijst naar de manier waarop de gegevens van die shop zijn opgebouwd.</p><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">1</span> Webshop met eigen Untappd-score</div><div class="leg-shops">De Biersalon, Bierloods22, Hops &amp; Hopes</div><ul><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop zelf.</li><li><b>Score:</b> staat bij het bier in de webshop (door de winkel overgenomen van Untappd).</li><li><b>Aantal beoordelingen:</b> uit de webshop als die het vermeldt; anders van Untappd of van een andere shop met hetzelfde bier.</li><li><b>Foto:</b> productfoto van de webshop.</li><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt.</li></ul><p class="leg-shop"><b>De Biersalon:</b> levert zelf aan: prijs 100%, score 94%, aantal 96%, foto 100%, brouwerij 100% (van 620 bieren).</p><p class="leg-shop"><b>Bierloods22:</b> uitverkochte bieren worden weggelaten (voorraad per bier gecontroleerd); exacte stijl, inhoud, ABV en land komen uit de productgegevens per bier; levert zelf aan: prijs 100%, score 71%, aantal 0%, foto 100%, brouwerij 99% (van 179 bieren).</p><p class="leg-shop"><b>Hops &amp; Hopes:</b> levert zelf aan: prijs 100%, score 98%, aantal 98%, foto 100%, brouwerij 100% (van 274 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">2</span> Webshop zonder Untappd-score</div><div class="leg-shops">De Hopwinkel, De Hoppenaar, Drankgigant</div><ul><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop zelf.</li><li><b>Score en aantal:</b> de webshop toont geen score. Die wordt opgezocht via de zoekfunctie van Untappd, of overgenomen van een andere shop met hetzelfde bier. Een zoekresultaat wordt 7 dagen onthouden. Let op: bij een verkeerde zoektreffer hoort de score bij een ander bier.</li><li><b>Foto:</b> productfoto van de webshop.</li><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt.</li></ul><p class="leg-shop"><b>De Hopwinkel:</b> de score die de webshop zelf vermeldt wordt NIET gebruikt, omdat die niet wordt bijgewerkt; de actuele score komt van een andere shop of wordt opgezocht; levert zelf aan: prijs 100%, score 71%, aantal 0%, foto 100%, brouwerij 100% (van 187 bieren).</p><p class="leg-shop"><b>De Hoppenaar:</b> levert zelf aan: prijs 100%, score 1%, aantal 0%, foto 100%, brouwerij 100% (van 348 bieren).</p><p class="leg-shop"><b>Drankgigant:</b> de brouwerij wordt afgeleid uit het begin van de productnaam; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; bieren zonder precieze substijl worden weggelaten; levert zelf aan: prijs 100%, score 0%, aantal 0%, foto 100%, brouwerij 0% (van 473 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">3</span> Untappd-menu met prijzen</div><div class="leg-shops">Bierbrigadier</div><ul><li><b>Prijs:</b> door de winkel zelf ingevuld in hun Untappd-menu.</li><li><b>Score:</b> rechtstreeks van Untappd.</li><li><b>Aantal beoordelingen:</b> staat niet op de menupagina; aangevuld via de Untappd-zoekfunctie of een andere shop.</li><li><b>Foto:</b> het etiket zoals het op Untappd staat.</li><li><b>Assortiment:</b> wat de winkel op Untappd heeft gezet. Er is geen webshop; het menu kan achterlopen op wat er echt in de winkel ligt.</li></ul><p class="leg-shop"><b>Bierbrigadier:</b> levert zelf aan: prijs 100%, score 98%, aantal 0%, foto 100%, brouwerij 100% (van 183 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">4</span> Untappd-menu zonder prijzen</div><div class="leg-shops">De Bierschuur, De Vershoek</div><ul><li><b>Prijs:</b> GELEEND, herkenbaar aan de ~ ervoor. Het menu toont geen prijzen; getoond wordt de prijs van hetzelfde bier bij een andere shop of uit de bierdatabase. Het is dus een schatting, geen echte winkelprijs. Bieren die nergens anders bekend zijn, hebben geen prijs.</li><li><b>Score:</b> rechtstreeks van Untappd.</li><li><b>Aantal beoordelingen:</b> staat niet op de menupagina; aangevuld via de Untappd-zoekfunctie of een andere shop.</li><li><b>Foto:</b> het etiket zoals het op Untappd staat.</li><li><b>Assortiment:</b> wat de winkel op Untappd heeft gezet. Er is geen webshop; het menu kan achterlopen op wat er echt in de winkel ligt.</li></ul><p class="leg-shop"><b>De Bierschuur:</b> geleende prijs = de laagste prijs elders of uit de database; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 0%, score 100%, aantal 0%, foto 100%, brouwerij 100% (van 285 bieren).</p><p class="leg-shop"><b>De Vershoek:</b> prijs bij voorkeur overgenomen van Bierloods22; anders de laagste prijs elders; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 0%, score 98%, aantal 0%, foto 100%, brouwerij 100% (van 172 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">5</span> Webshop, aangevuld vanuit het Untappd-menu</div><div class="leg-shops">Beer Dudes</div><ul><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt. De webshop is leidend, omdat het Untappd-menu kan achterlopen.</li><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop.</li><li><b>Score en aantal:</b> van Untappd als het bier ook in het Untappd-menu van de winkel staat; anders opgezocht via de Untappd-zoekfunctie.</li><li><b>Stijl en brouwerij:</b> exacte stijl van Untappd als het bier in het menu staat; de brouwerij komt uit de productgegevens van de webshop.</li><li><b>Foto:</b> productfoto van de webshop.</li></ul><p class="leg-shop"><b>Beer Dudes:</b> alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 100%, score 4%, aantal 0%, foto 100%, brouwerij 99% (van 357 bieren).</p></div><div class="leg-cat"><div class="leg-kop">Voor alle shops</div><ul><li>Filter &#x27;minimaal aantal beoordelingen&#x27;: de eerste ~50 beoordelingen komen vaak van de brouwerij en haar omgeving en trekken de score omhoog; tot ~100 beweegt de score nog flink, boven 200 is hij meestal redelijk stabiel en boven 500 stabiel. Bieren waarvan het aantal onbekend is, vallen bij dit filter weg.</li><li>Hetzelfde bier krijgt bij alle shops dezelfde naam, ook als de shops het verschillend schrijven (bijvoorbeeld &#x27;White Dog Will It Float #27&#x27; en &#x27;WILL IT FLOAT #27&#x27;). Alleen verschillen in schrijfwijze, een aangeplakt stijlwoord of een collab-partner tellen daarbij; een extra smaak of vat maakt er een ander bier van. Zoeken op de naam zoals de shop hem schrijft blijft werken.</li><li>Staat hetzelfde bier bij meerdere shops, dan krijgt het overal dezelfde Untappd-score: die van de bron met de meeste beoordelingen.</li><li>Ontbreekt een score, foto of inhoud, dan wordt die aangevuld uit de eigen bierdatabase (alles wat de scraper ooit heeft gezien).</li><li>Een ~ voor de prijs betekent: geleende prijs (schatting).</li><li>NIEUW = dit bier is in de afgelopen 7 dagen voor het eerst bij deze shop gezien. &#x27;was €...&#x27; = de prijs is in de afgelopen 7 dagen gedaald.</li><li>Een hartje = jij gaf een ander bier van dezelfde brouwerij in dezelfde stijl een 5.00 (New England / Hazy telt daarbij niet mee: Triple IPA en Triple NEIPA horen bij elkaar). Dat levert 8 bonuspunten op.</li><li>&#x27;≈ zelfde naam als ...&#x27; = een bier met dezelfde naam van een andere brouwerij staat in je lijsten (bijvoorbeeld een collab die bij twee brouwerijen is gebrouwen). De kaart wordt dan bewust niet gekleurd.</li><li>Tabblad &#x27;Alles&#x27; toont elk bier één keer, bij de shop met de laagste echte prijs (geleende prijzen tellen daarbij niet mee).</li><li>Prijs per liter wordt alleen berekend als de inhoud van het blik of de fles bekend is; anders staat het bier bij die sortering onderaan.</li><li>Prijsvergelijking onder een bier: rood = die andere shop is duurder, fel groen = die andere shop is goedkoper.</li><li>Groene kaart = al gehad. Gele kaart = in voorraad (R of H&amp;R).</li><li>Het getal rechtsboven elk bier (0-100) is de totaalscore: stijl 25, Untappd-score 35, aantal beoordelingen 10 en prijs per liter 30 punten, plus bonuspunten voor je favoriete stijlen bij een scherpe prijs.</li></ul></div>
+  <p class="mini">Het kleine cijfer achter elke shopnaam verwijst naar de manier waarop de gegevens van die shop zijn opgebouwd.</p><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">1</span> Webshop met eigen Untappd-score</div><div class="leg-shops">De Biersalon, Bierloods22, Hops &amp; Hopes</div><ul><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop zelf.</li><li><b>Score:</b> staat bij het bier in de webshop (door de winkel overgenomen van Untappd).</li><li><b>Aantal beoordelingen:</b> uit de webshop als die het vermeldt; anders van Untappd of van een andere shop met hetzelfde bier.</li><li><b>Foto:</b> productfoto van de webshop.</li><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt.</li></ul><p class="leg-shop"><b>De Biersalon:</b> levert zelf aan: prijs 100%, score 94%, aantal 96%, foto 100%, brouwerij 100% (van 619 bieren).</p><p class="leg-shop"><b>Bierloods22:</b> uitverkochte bieren worden weggelaten (voorraad per bier gecontroleerd); exacte stijl, inhoud, ABV en land komen uit de productgegevens per bier; levert zelf aan: prijs 100%, score 71%, aantal 0%, foto 100%, brouwerij 99% (van 179 bieren).</p><p class="leg-shop"><b>Hops &amp; Hopes:</b> levert zelf aan: prijs 100%, score 98%, aantal 98%, foto 100%, brouwerij 100% (van 274 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">2</span> Webshop zonder Untappd-score</div><div class="leg-shops">De Hopwinkel, De Hoppenaar, Drankgigant</div><ul><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop zelf.</li><li><b>Score en aantal:</b> de webshop toont geen score. Die wordt opgezocht via de zoekfunctie van Untappd, of overgenomen van een andere shop met hetzelfde bier. Een zoekresultaat wordt 7 dagen onthouden. Let op: bij een verkeerde zoektreffer hoort de score bij een ander bier.</li><li><b>Foto:</b> productfoto van de webshop.</li><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt.</li></ul><p class="leg-shop"><b>De Hopwinkel:</b> de score die de webshop zelf vermeldt wordt NIET gebruikt, omdat die niet wordt bijgewerkt; de actuele score komt van een andere shop of wordt opgezocht; levert zelf aan: prijs 100%, score 71%, aantal 0%, foto 100%, brouwerij 100% (van 187 bieren).</p><p class="leg-shop"><b>De Hoppenaar:</b> levert zelf aan: prijs 100%, score 1%, aantal 0%, foto 100%, brouwerij 100% (van 348 bieren).</p><p class="leg-shop"><b>Drankgigant:</b> de brouwerij wordt afgeleid uit het begin van de productnaam; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; bieren zonder precieze substijl worden weggelaten; levert zelf aan: prijs 100%, score 0%, aantal 0%, foto 100%, brouwerij 0% (van 473 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">3</span> Untappd-menu met prijzen</div><div class="leg-shops">Bierbrigadier</div><ul><li><b>Prijs:</b> door de winkel zelf ingevuld in hun Untappd-menu.</li><li><b>Score:</b> rechtstreeks van Untappd.</li><li><b>Aantal beoordelingen:</b> staat niet op de menupagina; aangevuld via de Untappd-zoekfunctie of een andere shop.</li><li><b>Foto:</b> het etiket zoals het op Untappd staat.</li><li><b>Assortiment:</b> wat de winkel op Untappd heeft gezet. Er is geen webshop; het menu kan achterlopen op wat er echt in de winkel ligt.</li></ul><p class="leg-shop"><b>Bierbrigadier:</b> levert zelf aan: prijs 100%, score 98%, aantal 0%, foto 100%, brouwerij 100% (van 183 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">4</span> Untappd-menu zonder prijzen</div><div class="leg-shops">De Bierschuur, De Vershoek</div><ul><li><b>Prijs:</b> GELEEND, herkenbaar aan de ~ ervoor. Het menu toont geen prijzen; getoond wordt de prijs van hetzelfde bier bij een andere shop of uit de bierdatabase. Het is dus een schatting, geen echte winkelprijs. Bieren die nergens anders bekend zijn, hebben geen prijs.</li><li><b>Score:</b> rechtstreeks van Untappd.</li><li><b>Aantal beoordelingen:</b> staat niet op de menupagina; aangevuld via de Untappd-zoekfunctie of een andere shop.</li><li><b>Foto:</b> het etiket zoals het op Untappd staat.</li><li><b>Assortiment:</b> wat de winkel op Untappd heeft gezet. Er is geen webshop; het menu kan achterlopen op wat er echt in de winkel ligt.</li></ul><p class="leg-shop"><b>De Bierschuur:</b> geleende prijs = de laagste prijs elders of uit de database; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 0%, score 100%, aantal 0%, foto 100%, brouwerij 100% (van 285 bieren).</p><p class="leg-shop"><b>De Vershoek:</b> prijs bij voorkeur overgenomen van Bierloods22; anders de laagste prijs elders; alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 0%, score 98%, aantal 0%, foto 100%, brouwerij 100% (van 172 bieren).</p></div><div class="leg-cat"><div class="leg-kop"><span class="leg-nr">5</span> Webshop, aangevuld vanuit het Untappd-menu</div><div class="leg-shops">Beer Dudes</div><ul><li><b>Assortiment:</b> wat de webshop op dit moment aanbiedt. De webshop is leidend, omdat het Untappd-menu kan achterlopen.</li><li><b>Prijs:</b> de actuele verkoopprijs uit de webshop.</li><li><b>Score en aantal:</b> van Untappd als het bier ook in het Untappd-menu van de winkel staat; anders opgezocht via de Untappd-zoekfunctie.</li><li><b>Stijl en brouwerij:</b> exacte stijl van Untappd als het bier in het menu staat; de brouwerij komt uit de productgegevens van de webshop.</li><li><b>Foto:</b> productfoto van de webshop.</li></ul><p class="leg-shop"><b>Beer Dudes:</b> alleen bieren met een gevonden Untappd-score van 4.00 of hoger; levert zelf aan: prijs 100%, score 5%, aantal 0%, foto 100%, brouwerij 99% (van 357 bieren).</p></div><div class="leg-cat"><div class="leg-kop">Voor alle shops</div><ul><li>Filter &#x27;minimaal aantal beoordelingen&#x27;: de eerste ~50 beoordelingen komen vaak van de brouwerij en haar omgeving en trekken de score omhoog; tot ~100 beweegt de score nog flink, boven 200 is hij meestal redelijk stabiel en boven 500 stabiel. Bieren waarvan het aantal onbekend is, vallen bij dit filter weg.</li><li>Hetzelfde bier krijgt bij alle shops dezelfde naam, ook als de shops het verschillend schrijven (bijvoorbeeld &#x27;White Dog Will It Float #27&#x27; en &#x27;WILL IT FLOAT #27&#x27;). Alleen verschillen in schrijfwijze, een aangeplakt stijlwoord of een collab-partner tellen daarbij; een extra smaak of vat maakt er een ander bier van. Zoeken op de naam zoals de shop hem schrijft blijft werken.</li><li>Staat hetzelfde bier bij meerdere shops, dan krijgt het overal dezelfde Untappd-score: die van de bron met de meeste beoordelingen.</li><li>Ontbreekt een score, foto of inhoud, dan wordt die aangevuld uit de eigen bierdatabase (alles wat de scraper ooit heeft gezien).</li><li>Een ~ voor de prijs betekent: geleende prijs (schatting).</li><li>NIEUW = dit bier is in de afgelopen 7 dagen voor het eerst bij deze shop gezien. &#x27;was €...&#x27; = de prijs is in de afgelopen 7 dagen gedaald.</li><li>Een hartje = jij gaf een ander bier van dezelfde brouwerij in dezelfde stijl een 5.00 (New England / Hazy telt daarbij niet mee: Triple IPA en Triple NEIPA horen bij elkaar). Dat levert 8 bonuspunten op.</li><li>&#x27;≈ zelfde naam als ...&#x27; = een bier met dezelfde naam van een andere brouwerij staat in je lijsten (bijvoorbeeld een collab die bij twee brouwerijen is gebrouwen). De kaart wordt dan bewust niet gekleurd.</li><li>Tabblad &#x27;Alles&#x27; toont elk bier één keer, bij de shop met de laagste echte prijs (geleende prijzen tellen daarbij niet mee).</li><li>Prijs per liter wordt alleen berekend als de inhoud van het blik of de fles bekend is; anders staat het bier bij die sortering onderaan.</li><li>Prijsvergelijking onder een bier: rood = die andere shop is duurder, fel groen = die andere shop is goedkoper.</li><li>Groene kaart = al gehad. Gele kaart = in voorraad (R of H&amp;R).</li><li>Het getal rechtsboven elk bier (0-100) is de totaalscore: stijl 25, Untappd-score 35, aantal beoordelingen 10 en prijs per liter 30 punten, plus bonuspunten voor je favoriete stijlen bij een scherpe prijs.</li></ul></div>
 </div>
 
 <div class="paneel" id="filterpaneel">
@@ -898,7 +898,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="prise de risque"
   data-stijl="IPA - Quadruple"
   data-untappd="4.34"
-  data-aantal="442"
+  data-aantal="444"
   data-prijs="13.19"
   data-sterk="1"
   data-gehad="0"
@@ -911,7 +911,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Prise De Risque</div>
   <div class="brewery">Brasserie du Bas-Canada</div></div>
   <div class="rechts"><div class="score">77.0</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/19_b38888fb-99ba-4b20-af0f-5c3f205b19ae.png?v=1792038182" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/19_b38888fb-99ba-4b20-af0f-5c3f205b19ae.png?v=1792038182')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Quadruple &middot; Canada &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (442)</div>
+  <div class="meta">IPA - Quadruple &middot; Canada &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (444)</div>
   <div class="vlag">★ in voorraad H&R</div>
   <div class="price-row"><span class="badge own">&euro; 13.19</span><span class="ppl">&euro; 27.89/l</span><span class="badge lager">Hops &amp; Hopes: &euro; 12.50</span><span class="badge hoger">De Vershoek: &euro; 13.45</span></div>
   <a href="https://debiersalon.nl/products/brasserie-du-bas-canada-prise-de-risque" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -1074,7 +1074,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="pime oo px cellar series"
   data-stijl="Stout - Imperial / Double"
   data-untappd="4.32"
-  data-aantal="21702"
+  data-aantal="21716"
   data-prijs="9.39"
   data-sterk="0"
   data-gehad="1"
@@ -1087,7 +1087,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Pime Öö PX (Cellar Series)</div>
   <div class="brewery">Pohjala</div></div>
   <div class="rechts"><div class="score">75.5</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/6_ad57f2a8-c1f5-4053-b1ab-b0b4e5a5b985.png?v=1796136524" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/6_ad57f2a8-c1f5-4053-b1ab-b0b4e5a5b985.png?v=1796136524')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double &middot; Estland &middot; 13.0% &middot; 33.0 cl &middot; Untappd 4.32 (21702)</div>
+  <div class="meta">Stout - Imperial / Double &middot; Estland &middot; 13.0% &middot; 33.0 cl &middot; Untappd 4.32 (21716)</div>
   <div class="vlag">✓ al gehad</div>
   <div class="price-row"><span class="badge own">&euro; 9.39</span><span class="ppl">&euro; 28.45/l</span><span class="badge">De Bierschuur: &euro; 9.39</span></div>
   <a href="https://debiersalon.nl/products/pohjala-pime-oo-px-cellar-series" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -6046,7 +6046,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="supermassive cafe deth 2026"
   data-stijl="Stout - Imperial / Double Coffee"
   data-untappd="4.42"
-  data-aantal="1317"
+  data-aantal="1319"
   data-prijs="17.49"
   data-sterk="0"
   data-gehad="0"
@@ -6059,7 +6059,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Supermassive Café Deth (2026)</div>
   <div class="brewery">Revolution Brewing</div></div>
   <div class="rechts"><div class="score">50.5</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_8948-removebg-preview.png?v=1789627073" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_8948-removebg-preview.png?v=1789627073')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double Coffee &middot; USA &middot; 14.0% &middot; 35.5 cl &middot; Untappd 4.42 (1317)</div>
+  <div class="meta">Stout - Imperial / Double Coffee &middot; USA &middot; 14.0% &middot; 35.5 cl &middot; Untappd 4.42 (1319)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 17.49</span><span class="ppl">&euro; 49.27/l</span><span class="badge lager">Hops &amp; Hopes: &euro; 17.25</span></div>
   <a href="https://debiersalon.nl/products/revolution-brewing-supermassive-cafe-deth-2026" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -6618,7 +6618,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="dethurana"
   data-stijl="Stout - Imperial / Double"
   data-untappd="4.37"
-  data-aantal="2024"
+  data-aantal="2025"
   data-prijs="16.99"
   data-sterk="0"
   data-gehad="0"
@@ -6631,7 +6631,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Dethurana</div>
   <div class="brewery">Revolution Brewing</div></div>
   <div class="rechts"><div class="score">49.0</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_7009-removebg-preview.png?v=1776933306" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_7009-removebg-preview.png?v=1776933306')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double &middot; USA &middot; 14.1% &middot; 35.5 cl &middot; Untappd 4.37 (2024)</div>
+  <div class="meta">Stout - Imperial / Double &middot; USA &middot; 14.1% &middot; 35.5 cl &middot; Untappd 4.37 (2025)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 16.99</span><span class="ppl">&euro; 47.86/l</span><span class="badge lager">Hops &amp; Hopes: &euro; 16.00</span></div>
   <a href="https://debiersalon.nl/products/revolution-brewing-dethurana" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -8879,28 +8879,6 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 10.49</span><span class="ppl">&euro; 22.18/l</span></div>
   <a href="https://debiersalon.nl/products/brasserie-du-bas-canada-flor-5e-baron-collab" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
-</div><div class="card sterk"
-  data-key="blackout near life experience"
-  data-naamkey="near life experience"
-  data-stijl="Stout - Imperial / Double Pastry"
-  data-untappd="4.0"
-  data-aantal="571"
-  data-prijs="10.49"
-  data-sterk="1"
-  data-gehad="0"
-  data-voorraad="0"
-  data-voorraad-r="0"
-  data-voorraad-hr="0"
-  data-score="41.3" data-shop="De Biersalon" data-shopnaam=""
-  data-geleend="0" data-ppl="31.79"
-  data-nieuw="0" data-daling="0">
-  <div class="top"><div><div class="name">Near Life Experience</div>
-  <div class="brewery">Blackout Brewing</div></div>
-  <div class="rechts"><div class="score">41.3</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_5097-removebg-preview.png?v=1763475096" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_5097-removebg-preview.png?v=1763475096')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double Pastry &middot; Roemenië &middot; 10.0% &middot; 33.0 cl &middot; Untappd 4.00 (571)</div>
-  <div class="vlag"></div>
-  <div class="price-row"><span class="badge own">&euro; 10.49</span><span class="ppl">&euro; 31.79/l</span></div>
-  <a href="https://debiersalon.nl/products/blackout-brewing-near-life-experience" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
   data-key="garage project sunrise valley"
   data-naamkey="sunrise valley"
@@ -9386,6 +9364,28 @@ body.toon-ppl .ppl { display:inline; }
   <div class="price-row"><span class="badge own">&euro; 23.49</span><span class="ppl">&euro; 66.17/l</span></div>
   <a href="https://debiersalon.nl/products/prairie-artisan-ales-sticky-mittens" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
+  data-key="popihn imperial stout cerise griotte tonka"
+  data-naamkey="imperial stout cerise griotte tonka"
+  data-stijl="Stout - Imperial / Double"
+  data-untappd="4.03"
+  data-aantal="51"
+  data-prijs="6.99"
+  data-sterk="0"
+  data-gehad="0"
+  data-voorraad="0"
+  data-voorraad-r="0"
+  data-voorraad-hr="0"
+  data-score="39.0" data-shop="De Biersalon" data-shopnaam=""
+  data-geleend="0" data-ppl="21.18"
+  data-nieuw="0" data-daling="0">
+  <div class="top"><div><div class="name">Imperial Stout - Cerise Griotte / Tonka</div>
+  <div class="brewery">Popihn</div></div>
+  <div class="rechts"><div class="score">39.0</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6452-removebg-preview.png?v=1773147864" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6452-removebg-preview.png?v=1773147864')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">Stout - Imperial / Double &middot; Frankrijk &middot; 10.0% &middot; 33.0 cl &middot; Untappd 4.03 (51)</div>
+  <div class="vlag"></div>
+  <div class="price-row"><span class="badge own">&euro; 6.99</span><span class="ppl">&euro; 21.18/l</span></div>
+  <a href="https://debiersalon.nl/products/popihn-imperial-stout-cerise-griotte-tonka" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
+</div><div class="card"
   data-key="drekker radioactive paradise drekkerfest 12 release"
   data-naamkey="radioactive paradise drekkerfest 12 release"
   data-stijl="Sour - Other"
@@ -9539,28 +9539,6 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 9.99</span><span class="ppl">&euro; 21.12/l</span></div>
   <a href="https://debiersalon.nl/products/emporium-microbrasserie-de-paille" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
-</div><div class="card"
-  data-key="menno olivier paradox"
-  data-naamkey="paradox"
-  data-stijl="Sour - Traditional Gose"
-  data-untappd="4.01"
-  data-aantal="182"
-  data-prijs="7.49"
-  data-sterk="0"
-  data-gehad="0"
-  data-voorraad="0"
-  data-voorraad-r="0"
-  data-voorraad-hr="0"
-  data-score="37.7" data-shop="De Biersalon" data-shopnaam=""
-  data-geleend="0" data-ppl="22.7"
-  data-nieuw="0" data-daling="0">
-  <div class="top"><div><div class="name">Paradox</div>
-  <div class="brewery">Menno Olivier Brewing</div></div>
-  <div class="rechts"><div class="score">37.7</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6974-removebg-preview.png?v=1776772684" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6974-removebg-preview.png?v=1776772684')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Sour - Traditional Gose &middot; Spanje &middot; 13.0% &middot; 33.0 cl &middot; Untappd 4.01 (182)</div>
-  <div class="vlag"></div>
-  <div class="price-row"><span class="badge own">&euro; 7.49</span><span class="ppl">&euro; 22.70/l</span></div>
-  <a href="https://debiersalon.nl/products/menno-olivier-brewing-paradox" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
   data-key="alesmith barrel aged speedway stout coffee cake edition 2024"
   data-naamkey="barrel aged speedway stout coffee cake edition 2024"
@@ -10089,28 +10067,6 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 10.49</span><span class="ppl">&euro; 31.79/l</span></div>
   <a href="https://debiersalon.nl/products/blackout-brewing-the-soil-of-a-mans-heart-is-stonier" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
-</div><div class="card"
-  data-key="lupum oak honeydew cinnamon"
-  data-naamkey="oak honeydew cinnamon"
-  data-stijl="Stout - Imperial / Double"
-  data-untappd="4.0"
-  data-aantal="178"
-  data-prijs="8.19"
-  data-sterk="0"
-  data-gehad="0"
-  data-voorraad="0"
-  data-voorraad-r="0"
-  data-voorraad-hr="0"
-  data-score="34.9" data-shop="De Biersalon" data-shopnaam=""
-  data-geleend="0" data-ppl="24.82"
-  data-nieuw="0" data-daling="0">
-  <div class="top"><div><div class="name">Oak Honeydew &amp; Cinnamon</div>
-  <div class="brewery">Lupum</div></div>
-  <div class="rechts"><div class="score">34.9</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6798-removebg-preview.png?v=1775570804" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6798-removebg-preview.png?v=1775570804')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double &middot; Portugal &middot; 13.2% &middot; 33.0 cl &middot; Untappd 4.00 (178)</div>
-  <div class="vlag"></div>
-  <div class="price-row"><span class="badge own">&euro; 8.19</span><span class="ppl">&euro; 24.82/l</span></div>
-  <a href="https://debiersalon.nl/products/lupum-lupum-oak-honeydew-cinnamon" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
   data-key="brewlihan sophomore blend 2024"
   data-naamkey="sophomore blend 2024"
@@ -13851,6 +13807,28 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 21.99</span><span class="ppl">&euro; 58.64/l</span></div>
   <a href="https://debiersalon.nl/products/garage-project-engeltjes-pis-2026" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
+</div><div class="card"
+  data-key="bad bones prescription renewal guatemalan coffee"
+  data-naamkey="prescription renewal guatemalan coffee"
+  data-stijl="Stout - Imperial / Double Coffee"
+  data-untappd="4.05"
+  data-aantal="43"
+  data-prijs="26.49"
+  data-sterk="0"
+  data-gehad="0"
+  data-voorraad="0"
+  data-voorraad-r="0"
+  data-voorraad-hr="0"
+  data-score="0.0" data-shop="De Biersalon" data-shopnaam=""
+  data-geleend="0" data-ppl="70.64"
+  data-nieuw="0" data-daling="0">
+  <div class="top"><div><div class="name">PRESCRIPTION RENEWAL: GUATEMALAN COFFEE</div>
+  <div class="brewery">Bad Bones</div></div>
+  <div class="rechts"><div class="score">0.0</div><img class="label-img" src="https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6242-removebg-preview.png?v=1772112388" alt="" loading="lazy" onclick="openImg('https://cdn.shopify.com/s/files/1/0915/5172/8003/files/IMG_6242-removebg-preview.png?v=1772112388')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">Stout - Imperial / Double Coffee &middot; Canada &middot; 11.9% &middot; 37.5 cl &middot; Untappd 4.05 (43)</div>
+  <div class="vlag"></div>
+  <div class="price-row"><span class="badge own">&euro; 26.49</span><span class="ppl">&euro; 70.64/l</span></div>
+  <a href="https://debiersalon.nl/products/bad-bones-prescription" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div></div><div class="panel" data-key="bierschuur"><div class="card wens"
   data-key="goose island beer bourbon county brand stout 2018 15 2"
   data-naamkey="bourbon county brand stout 2018 15 2"
@@ -14098,7 +14076,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="pime oo px cellar series"
   data-stijl="Stout - Imperial / Double"
   data-untappd="4.32"
-  data-aantal="21702"
+  data-aantal="21716"
   data-prijs="9.39"
   data-sterk="0"
   data-gehad="1"
@@ -14111,7 +14089,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Pime Öö PX (Cellar Series)</div>
   <div class="brewery">Põhjala</div></div>
   <div class="rechts"><div class="score">75.5</div><img class="label-img" src="https://labels.untappd.com/1127484" alt="" loading="lazy" onclick="openImg('https://labels.untappd.com/1127484')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double &middot; 13.0% &middot; 33.0 cl &middot; Untappd 4.32 (21702)</div>
+  <div class="meta">Stout - Imperial / Double &middot; 13.0% &middot; 33.0 cl &middot; Untappd 4.32 (21716)</div>
   <div class="vlag">✓ al gehad</div>
   <div class="price-row"><span class="badge own">~&euro; 9.39</span><span class="ppl">&euro; 28.45/l</span><span class="badge">De Biersalon: &euro; 9.39</span></div>
   <a href="https://untappd.com/b/pohjala-pime-oo-px-cellar-series/1127484" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -28552,7 +28530,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="alien intelligence pulp"
   data-stijl="Sour - Smoothie / Pastry"
   data-untappd="4.25"
-  data-aantal="1894"
+  data-aantal="1895"
   data-prijs="8.95"
   data-sterk="1"
   data-gehad="1"
@@ -28565,7 +28543,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Alien Intelligence (PULP)</div>
   <div class="brewery">Elmeleven</div></div>
   <div class="rechts"><div class="score">85.0</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2512684/elmel12.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2512684/elmel12.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Sour - Smoothie / Pastry &middot; Zweden &middot; 5.0% &middot; 44.0 cl &middot; Untappd 4.25 (1894)</div>
+  <div class="meta">Sour - Smoothie / Pastry &middot; Zweden &middot; 5.0% &middot; 44.0 cl &middot; Untappd 4.25 (1895)</div>
   <div class="vlag">✓ al gehad</div><div class="labels"><span class="lbl smaak">&hearts; jij gaf Alien Intelligence (PULP) van deze brouwer een 5.00 in dezelfde stijl</span></div>
   <div class="price-row"><span class="badge own">&euro; 8.95</span><span class="ppl">&euro; 20.34/l</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/alien-intelligence-pulp-elmeleven" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -28794,7 +28772,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="prise de risque"
   data-stijl="IPA - Quadruple"
   data-untappd="4.34"
-  data-aantal="442"
+  data-aantal="444"
   data-prijs="12.5"
   data-sterk="1"
   data-gehad="0"
@@ -28807,7 +28785,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Prise De Risque</div>
   <div class="brewery">Brasserie du Bas-Canada</div></div>
   <div class="rechts"><div class="score">82.0</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519824/prise.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519824/prise.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Quadruple &middot; Canada &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (442)</div>
+  <div class="meta">IPA - Quadruple &middot; Canada &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (444)</div>
   <div class="vlag">★ in voorraad H&R</div>
   <div class="price-row"><span class="badge own">&euro; 12.50</span><span class="ppl">&euro; 26.43/l</span><span class="badge hoger">De Biersalon: &euro; 13.19</span><span class="badge hoger">De Vershoek: &euro; 13.45</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/prise-de-risque-brasserie-du-bas-canada" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -29124,7 +29102,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="nuclear mysticism church version"
   data-stijl="IPA - Triple"
   data-untappd="4.18"
-  data-aantal="278"
+  data-aantal="284"
   data-prijs="10.25"
   data-sterk="1"
   data-gehad="0"
@@ -29137,7 +29115,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Nuclear Mysticism (Church Version)</div>
   <div class="brewery">Omnipollo</div></div>
   <div class="rechts"><div class="score">77.3</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522163/5784.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522163/5784.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Triple &middot; Zweden &middot; 10.0% &middot; 44.0 cl &middot; Untappd 4.18 (278)</div>
+  <div class="meta">IPA - Triple &middot; Zweden &middot; 10.0% &middot; 44.0 cl &middot; Untappd 4.18 (284)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 10.25</span><span class="ppl">&euro; 23.30/l</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/nuclear-mysticism-church-version-omnipollo-test" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -29387,21 +29365,21 @@ body.toon-ppl .ppl { display:inline; }
   data-key="third moon triple night beast"
   data-naamkey="triple night beast"
   data-stijl="IPA - Triple New England / Hazy"
-  data-untappd="4.31"
-  data-aantal="324"
+  data-untappd="4.32"
+  data-aantal="325"
   data-prijs="12.75"
   data-sterk="1"
   data-gehad="0"
   data-voorraad="0"
   data-voorraad-r="0"
   data-voorraad-hr="0"
-  data-score="72.8" data-shop="Hops &amp; Hopes" data-shopnaam=""
+  data-score="73.4" data-shop="Hops &amp; Hopes" data-shopnaam=""
   data-geleend="0" data-ppl="26.96"
   data-nieuw="0" data-daling="0">
   <div class="top"><div><div class="name">Triple Night Beast</div>
   <div class="brewery">Third Moon Brewing Company</div></div>
-  <div class="rechts"><div class="score">72.8</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519836/triplenight.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519836/triplenight.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Triple New England / Hazy &middot; Canada &middot; 10.5% &middot; 47.3 cl &middot; Untappd 4.31 (324)</div>
+  <div class="rechts"><div class="score">73.4</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519836/triplenight.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2519836/triplenight.webp')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">IPA - Triple New England / Hazy &middot; Canada &middot; 10.5% &middot; 47.3 cl &middot; Untappd 4.32 (325)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 12.75</span><span class="ppl">&euro; 26.96/l</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/triple-night-beast-third-moon-brewing-company" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -30092,7 +30070,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="heads nor tails"
   data-stijl="IPA - Triple New England / Hazy"
   data-untappd="4.38"
-  data-aantal="2497"
+  data-aantal="2499"
   data-prijs="16.43"
   data-sterk="1"
   data-gehad="0"
@@ -30105,7 +30083,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Heads Nor Tails</div>
   <div class="brewery">Monkish Brewing Co.</div></div>
   <div class="rechts"><div class="score">62.0</div><img class="label-img" src="https://www.hopsandhopes.nl/dist/images/badge-sale-kerst.svg" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/dist/images/badge-sale-kerst.svg')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Triple New England / Hazy &middot; USA &middot; 10.5% &middot; 47.3 cl &middot; Untappd 4.38 (2497)</div>
+  <div class="meta">IPA - Triple New England / Hazy &middot; USA &middot; 10.5% &middot; 47.3 cl &middot; Untappd 4.38 (2499)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 16.43</span><span class="ppl">&euro; 34.74/l</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/heads-nor-tails-monkish-brewing-co." target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -31148,7 +31126,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="dethurana"
   data-stijl="Stout - Imperial / Double"
   data-untappd="4.37"
-  data-aantal="2024"
+  data-aantal="2025"
   data-prijs="16.0"
   data-sterk="0"
   data-gehad="0"
@@ -31161,7 +31139,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Dethurana</div>
   <div class="brewery">Revolution Brewing Company</div></div>
   <div class="rechts"><div class="score">51.0</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2503407/5156.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2503407/5156.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double &middot; USA &middot; 14.1% &middot; 35.5 cl &middot; Untappd 4.37 (2024)</div>
+  <div class="meta">Stout - Imperial / Double &middot; USA &middot; 14.1% &middot; 35.5 cl &middot; Untappd 4.37 (2025)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 16.00</span><span class="ppl">&euro; 45.07/l</span><span class="badge hoger">De Biersalon: &euro; 16.99</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/dethurana-revolution-brewing-company" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -31170,7 +31148,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="supermassive cafe deth 2026"
   data-stijl="Stout - Imperial / Double Coffee"
   data-untappd="4.42"
-  data-aantal="1317"
+  data-aantal="1319"
   data-prijs="17.25"
   data-sterk="0"
   data-gehad="0"
@@ -31183,7 +31161,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Supermassive Café Deth (2026)</div>
   <div class="brewery">Revolution Brewing Company</div></div>
   <div class="rechts"><div class="score">50.9</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2517134/5641.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2517134/5641.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double Coffee &middot; USA &middot; 14.0% &middot; 35.5 cl &middot; Untappd 4.42 (1317)</div>
+  <div class="meta">Stout - Imperial / Double Coffee &middot; USA &middot; 14.0% &middot; 35.5 cl &middot; Untappd 4.42 (1319)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 17.25</span><span class="ppl">&euro; 48.59/l</span><span class="badge hoger">De Biersalon: &euro; 17.49</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/supermassive-café-deth-2026-revolution-brewing-company" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -31456,20 +31434,20 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="flow state"
   data-stijl="IPA - Imperial / Double New England / Hazy"
   data-untappd="4.08"
-  data-aantal="572"
+  data-aantal="590"
   data-prijs="7.5"
   data-sterk="0"
   data-gehad="0"
   data-voorraad="0"
   data-voorraad-r="0"
   data-voorraad-hr="0"
-  data-score="49.2" data-shop="Hops &amp; Hopes" data-shopnaam=""
+  data-score="49.3" data-shop="Hops &amp; Hopes" data-shopnaam=""
   data-geleend="0" data-ppl="17.05"
   data-nieuw="0" data-daling="0">
   <div class="top"><div><div class="name">Flow State</div>
   <div class="brewery">Salikatt Bryggeri</div></div>
-  <div class="rechts"><div class="score">49.2</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522909/flowstate.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522909/flowstate.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; Noorwegen &middot; 8.0% &middot; 44.0 cl &middot; Untappd 4.08 (572)</div>
+  <div class="rechts"><div class="score">49.3</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522909/flowstate.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522909/flowstate.webp')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; Noorwegen &middot; 8.0% &middot; 44.0 cl &middot; Untappd 4.08 (590)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 7.50</span><span class="ppl">&euro; 17.05/l</span><span class="badge lager">De Vershoek: &euro; 6.75</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/flow-state-salikatt-bryggeri" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -33194,7 +33172,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="unlimited texting"
   data-stijl="IPA - Imperial / Double New England / Hazy"
   data-untappd="4.46"
-  data-aantal="760"
+  data-aantal="766"
   data-prijs="22.5"
   data-sterk="0"
   data-gehad="0"
@@ -33207,7 +33185,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">UNLIMITED TEXTING</div>
   <div class="brewery">Deep Fried Beers</div></div>
   <div class="rechts"><div class="score">27.1</div><img class="label-img" src="https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522375/unlimited.webp" alt="" loading="lazy" onclick="openImg('https://www.hopsandhopes.nl/uploads/media/products/_thumb/2522375/unlimited.webp')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; USA &middot; 9.2% &middot; 47.3 cl &middot; Untappd 4.46 (760)</div>
+  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; USA &middot; 9.2% &middot; 47.3 cl &middot; Untappd 4.46 (766)</div>
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 22.50</span><span class="ppl">&euro; 47.57/l</span></div>
   <a href="https://www.hopsandhopes.nl/bieren/unlimited-texting-deep-fried-beers" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -34580,7 +34558,7 @@ body.toon-ppl .ppl { display:inline; }
   data-naamkey="prise de risque"
   data-stijl="IPA - Quadruple"
   data-untappd="4.34"
-  data-aantal="442"
+  data-aantal="444"
   data-prijs="13.45"
   data-sterk="1"
   data-gehad="0"
@@ -34593,7 +34571,7 @@ body.toon-ppl .ppl { display:inline; }
   <div class="top"><div><div class="name">Prise De Risque</div>
   <div class="brewery">Brasserie du Bas-Canada</div></div>
   <div class="rechts"><div class="score">75.1</div><img class="label-img" src="https://labels.untappd.com/6842766" alt="" loading="lazy" onclick="openImg('https://labels.untappd.com/6842766')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Quadruple &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (442)</div>
+  <div class="meta">IPA - Quadruple &middot; 11.3% &middot; 47.3 cl &middot; Untappd 4.34 (444)</div>
   <div class="vlag">★ in voorraad H&R</div>
   <div class="price-row"><span class="badge own">~&euro; 13.45</span><span class="ppl">&euro; 28.44/l</span><span class="badge lager">De Biersalon: &euro; 13.19</span><span class="badge lager">Hops &amp; Hopes: &euro; 12.50</span></div>
   <a href="https://untappd.com/b/brasserie-du-bas-canada-prise-de-risque/6842766" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
@@ -35918,6 +35896,28 @@ body.toon-ppl .ppl { display:inline; }
   <div class="price-row"><span class="badge own">~&euro; 12.33</span><span class="ppl">&euro; 32.88/l</span><span class="badge hoger">Hops &amp; Hopes: &euro; 14.50</span><span class="badge hoger">De Hoppenaar: &euro; 14.95</span></div>
   <a href="https://untappd.com/b/bevog-brewery-eira-2025/6590490" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
+  data-key="salikatt flow state"
+  data-naamkey="flow state"
+  data-stijl="IPA - Imperial / Double New England / Hazy"
+  data-untappd="4.08"
+  data-aantal="590"
+  data-prijs="6.75"
+  data-sterk="0"
+  data-gehad="0"
+  data-voorraad="0"
+  data-voorraad-r="0"
+  data-voorraad-hr="0"
+  data-score="51.1" data-shop="De Vershoek" data-shopnaam=""
+  data-geleend="1" data-ppl="15.34"
+  data-nieuw="0" data-daling="0">
+  <div class="top"><div><div class="name">Flow State</div>
+  <div class="brewery">Salikatt</div></div>
+  <div class="rechts"><div class="score">51.1</div><img class="label-img" src="https://labels.untappd.com/7657977" alt="" loading="lazy" onclick="openImg('https://labels.untappd.com/7657977')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; 8.0% &middot; 44.0 cl &middot; Untappd 4.08 (590)</div>
+  <div class="vlag"></div>
+  <div class="price-row"><span class="badge own">~&euro; 6.75</span><span class="ppl">&euro; 15.34/l</span><span class="badge hoger">Hops &amp; Hopes: &euro; 7.50</span></div>
+  <a href="https://untappd.com/b/salikatt-flow-state/7657977" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
+</div><div class="card"
   data-key="salikatt second wind"
   data-naamkey="second wind"
   data-stijl="IPA - Imperial / Double New England / Hazy"
@@ -35939,28 +35939,6 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">~&euro; 6.69</span><span class="ppl">&euro; 15.20/l</span><span class="badge hoger">De Hoppenaar: &euro; 6.95</span><span class="badge hoger">Bierbrigadier: &euro; 6.99</span></div>
   <a href="https://untappd.com/b/salikatt-second-wind/6845780" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
-</div><div class="card"
-  data-key="salikatt flow state"
-  data-naamkey="flow state"
-  data-stijl="IPA - Imperial / Double New England / Hazy"
-  data-untappd="4.08"
-  data-aantal="572"
-  data-prijs="6.75"
-  data-sterk="0"
-  data-gehad="0"
-  data-voorraad="0"
-  data-voorraad-r="0"
-  data-voorraad-hr="0"
-  data-score="51.0" data-shop="De Vershoek" data-shopnaam=""
-  data-geleend="1" data-ppl="15.34"
-  data-nieuw="0" data-daling="0">
-  <div class="top"><div><div class="name">Flow State</div>
-  <div class="brewery">Salikatt</div></div>
-  <div class="rechts"><div class="score">51.0</div><img class="label-img" src="https://labels.untappd.com/7657977" alt="" loading="lazy" onclick="openImg('https://labels.untappd.com/7657977')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">IPA - Imperial / Double New England / Hazy &middot; 8.0% &middot; 44.0 cl &middot; Untappd 4.08 (572)</div>
-  <div class="vlag"></div>
-  <div class="price-row"><span class="badge own">~&euro; 6.75</span><span class="ppl">&euro; 15.34/l</span><span class="badge hoger">Hops &amp; Hopes: &euro; 7.50</span></div>
-  <a href="https://untappd.com/b/salikatt-flow-state/7657977" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card gehad"
   data-key="fraugruber soaked oats"
   data-naamkey="soaked oats"
@@ -38756,6 +38734,28 @@ body.toon-ppl .ppl { display:inline; }
   <div class="price-row"><span class="badge own">&euro; 6.20</span><span class="ppl">&euro; 18.79/l</span></div>
   <a href="https://www.beerdudes.club/bier/de-molen-peat-spade/" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
+  data-key="de 12 stuyvers dessert as breakfast"
+  data-naamkey="dessert as breakfast"
+  data-stijl="Stout - Imperial / Double Oatmeal"
+  data-untappd="4.13"
+  data-aantal=""
+  data-prijs="5.4"
+  data-sterk="0"
+  data-gehad="0"
+  data-voorraad="0"
+  data-voorraad-r="0"
+  data-voorraad-hr="0"
+  data-score="50.8" data-shop="Beer Dudes" data-shopnaam=""
+  data-geleend="0" data-ppl="14.4"
+  data-nieuw="1" data-daling="0">
+  <div class="top"><div><div class="name">Dessert As Breakfast</div>
+  <div class="brewery">Brouwerij De 12 Stuyvers</div></div>
+  <div class="rechts"><div class="score">50.8</div><img class="label-img" src="https://www.beerdudes.club/wp-content/uploads/2026/12/brouwerij-de-12-stuyvers-dessert-as-breakfast-beer-dudes-299x314.png" alt="" loading="lazy" onclick="openImg('https://www.beerdudes.club/wp-content/uploads/2026/12/brouwerij-de-12-stuyvers-dessert-as-breakfast-beer-dudes-299x314.png')" onerror="this.style.display='none'"></div></div>
+  <div class="meta">Stout - Imperial / Double Oatmeal &middot; Nederland &middot; 13.0% &middot; 37.5 cl &middot; Untappd 4.13</div>
+  <div class="vlag"></div><div class="labels"><span class="lbl nieuw">NIEUW</span></div>
+  <div class="price-row"><span class="badge own">&euro; 5.40</span><span class="ppl">&euro; 14.40/l</span><span class="badge hoger">Bierloods22: &euro; 6.30</span></div>
+  <a href="https://www.beerdudes.club/bier/brouwerij-de-12-stuyvers-dessert-as-breakfast/" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
+</div><div class="card"
   data-key="oedipus studio oedipus pamela vintage 2022"
   data-naamkey="studio oedipus pamela vintage 2022"
   data-stijl="Sour - Other Gose"
@@ -39019,28 +39019,6 @@ body.toon-ppl .ppl { display:inline; }
   <div class="vlag"></div>
   <div class="price-row"><span class="badge own">&euro; 6.20</span><span class="ppl">&euro; 18.79/l</span></div>
   <a href="https://www.beerdudes.club/bier/de-struise-brouwers-masters-of-darkness-bourbon-speyside-whisky-ba-black-damnation-xxix/" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
-</div><div class="card"
-  data-key="de 12 stuyvers dessert as breakfast"
-  data-naamkey="dessert as breakfast"
-  data-stijl="Stout - Imperial / Double Oatmeal"
-  data-untappd="4.12"
-  data-aantal=""
-  data-prijs="5.4"
-  data-sterk="0"
-  data-gehad="0"
-  data-voorraad="0"
-  data-voorraad-r="0"
-  data-voorraad-hr="0"
-  data-score="49.1" data-shop="Beer Dudes" data-shopnaam=""
-  data-geleend="0" data-ppl="14.4"
-  data-nieuw="1" data-daling="0">
-  <div class="top"><div><div class="name">Dessert As Breakfast</div>
-  <div class="brewery">Brouwerij De 12 Stuyvers</div></div>
-  <div class="rechts"><div class="score">49.1</div><img class="label-img" src="https://www.beerdudes.club/wp-content/uploads/2026/12/brouwerij-de-12-stuyvers-dessert-as-breakfast-beer-dudes-299x314.png" alt="" loading="lazy" onclick="openImg('https://www.beerdudes.club/wp-content/uploads/2026/12/brouwerij-de-12-stuyvers-dessert-as-breakfast-beer-dudes-299x314.png')" onerror="this.style.display='none'"></div></div>
-  <div class="meta">Stout - Imperial / Double Oatmeal &middot; Nederland &middot; 13.0% &middot; 37.5 cl &middot; Untappd 4.12</div>
-  <div class="vlag"></div><div class="labels"><span class="lbl nieuw">NIEUW</span></div>
-  <div class="price-row"><span class="badge own">&euro; 5.40</span><span class="ppl">&euro; 14.40/l</span><span class="badge hoger">Bierloods22: &euro; 6.30</span></div>
-  <a href="https://www.beerdudes.club/bier/brouwerij-de-12-stuyvers-dessert-as-breakfast/" target="_blank" rel="noopener">Bekijk in shop &rarr;</a>
 </div><div class="card"
   data-key="the kernel the kernel imperial brown stout london 1856"
   data-naamkey="the kernel imperial brown stout london 1856"
