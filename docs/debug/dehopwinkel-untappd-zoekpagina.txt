@@ -39,8 +39,8 @@
 		<link rel="stylesheet" href="https://untappd.com/assets/v3/css/refresh.css?v=4.5.61" />
 		<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 		<link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
-			<script src="https://untappd.com/assets/v3/js/common/min/site_common_min.js?v=2.8.69"></script>
-	<script src="https://untappd.com/assets/js/global/user_flair.min.js?v=2.8.69"></script>
+			<script src="https://untappd.com/assets/v3/js/common/min/site_common_min.js?v=2.8.70"></script>
+	<script src="https://untappd.com/assets/js/global/user_flair.min.js?v=2.8.70"></script>
 				<link rel="stylesheet" href="https://untappd.com/assets/css/facybox.min.css?v=4.5.61" />
 			
 		<link rel="stylesheet" href="https://untappd.com/assets/css/jquery.notifyBar.min.css?v=4.5.61" />
@@ -79,10 +79,10 @@
 	</script>
 	
 	<!-- algoliasearch -->
-	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/algoliasearch.min.js?v2.8.69"></script>
-	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/autocomplete.min.js?v2.8.69"></script>
-	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/lodash.min.js?v2.8.69"></script>
-	<script type="text/javascript" src="https://untappd.com/assets/js/global/autosearch_tracking.min.js?v2.8.69"></script>
+	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/algoliasearch.min.js?v2.8.70"></script>
+	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/autocomplete.min.js?v2.8.70"></script>
+	<script type="text/javascript" src="https://assets.untappd.com/assets/libs/js/lodash.min.js?v2.8.70"></script>
+	<script type="text/javascript" src="https://untappd.com/assets/js/global/autosearch_tracking.min.js?v2.8.70"></script>
 
 	<script>
         !function(e,a,t,n,s,i,c){e.AlgoliaAnalyticsObject=s,e.aa=e.aa||function(){(e.aa.queue=e.aa.queue||[]).push(arguments)},i=a.createElement(t),c=a.getElementsByTagName(t)[0],i.async=1,i.src="https://cdn.jsdelivr.net/npm/search-insights@0.0.14",c.parentNode.insertBefore(i,c)}(window,document,"script",0,"aa");
@@ -420,21 +420,30 @@ $(document).ready(() => {
 	        <div class="box">
             <div class="content">
                 <h3>Global Top Beers</h3>                    <div class="item">
-                        <a href="/b/societe-brewing-company-the-pupil/176609" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/voodoo-brewing-company-lacto-kooler-green/3329654" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-176609_73e02_sm.jpeg" alt="The Pupil label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-3329654_c0bfe_sm.jpeg" alt="Lacto-Kooler (Green) label">
                             </p><p class="text">
-                                <span class="name">The Pupil</span>
-                                <span class="brewery">Societe Brewing Company</span>                            </p>
+                                <span class="name">Lacto-Kooler (Green)</span>
+                                <span class="brewery">Voodoo Brewing Company</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/amager-bryghus-black-bear/6838179" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/moersleutel-craft-brewery-advent-special-2026-white-chocolate-macadamia-blondie/7658159" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6838179_d8eaf_sm.jpeg" alt="Black Bear label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7658159_237fb_sm.jpeg" alt="Advent Special 2026: White Chocolate Macadamia Blondie label">
                             </p><p class="text">
-                                <span class="name">Black Bear</span>
-                                <span class="brewery">Amager Bryghus</span>                            </p>
+                                <span class="name">Advent Special 2026: White Chocolate Macadamia Blondie</span>
+                                <span class="brewery">Moersleutel Craft Brewery</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/coolhead-brew-salmiac-sea-buckthorn-mango-sour/6961219" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6961219_92e43_sm.jpeg" alt="Salmiac Sea Buckthorn Mango Sour label">
+                            </p><p class="text">
+                                <span class="name">Salmiac Sea Buckthorn Mango Sour</span>
+                                <span class="brewery">CoolHead Brew</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
@@ -447,12 +456,48 @@ $(document).ready(() => {
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/hertog-jan-hertog-jan-proeftuin-20-gildenbier/7686737" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/jelster-everybody-be-cool-this-is-a-robbery/7674545" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7686737_5463a_sm.jpeg" alt="Hertog Jan Proeftuin #20: Gildenbier label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7674545_52694_sm.jpeg" alt="EVERYBODY BE COOL THIS IS A ROBBERY! label">
                             </p><p class="text">
-                                <span class="name">Hertog Jan Proeftuin #20: Gildenbier</span>
-                                <span class="brewery">Hertog Jan</span>                            </p>
+                                <span class="name">EVERYBODY BE COOL THIS IS A ROBBERY!</span>
+                                <span class="brewery">JELSTER</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/brauhaus-hartmannsdorf-hartmannsdorfer-pils/194283" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-194283_80da5_sm.jpeg" alt="Hartmannsdorfer Pils label">
+                            </p><p class="text">
+                                <span class="name">Hartmannsdorfer Pils</span>
+                                <span class="brewery">Brauhaus Hartmannsdorf</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/coolhead-brew-dropbox/7685220" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7685220_e8bbe_sm.jpeg" alt="Dropbox label">
+                            </p><p class="text">
+                                <span class="name">Dropbox</span>
+                                <span class="brewery">CoolHead Brew</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/brouwerij-van-steenberge-gentse-tripel/56830" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-GentseTripel_56830.jpeg" alt="Gentse Tripel label">
+                            </p><p class="text">
+                                <span class="name">Gentse Tripel</span>
+                                <span class="brewery">Brouwerij Van Steenberge</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/societe-brewing-company-the-pupil/176609" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-176609_73e02_sm.jpeg" alt="The Pupil label">
+                            </p><p class="text">
+                                <span class="name">The Pupil</span>
+                                <span class="brewery">Societe Brewing Company</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
@@ -464,74 +509,29 @@ $(document).ready(() => {
                                 <span class="brewery">Sierra Nevada Brewing Co.</span>                            </p>
                         </a>
                     </div>
-                                        <div class="item">
-                        <a href="/b/karmeliten-brauerei-straubing-kloster-urtyp/156937" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-_156937_sm_7da48c0fc070b863cdfc6e129557b9.jpeg" alt="Kloster Urtyp label">
-                            </p><p class="text">
-                                <span class="name">Kloster Urtyp</span>
-                                <span class="brewery">Karmeliten Brauerei Straubing</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/bereta-brewing-co-moov/7673476" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7673476_106ea_sm.jpeg" alt="Moov label">
-                            </p><p class="text">
-                                <span class="name">Moov</span>
-                                <span class="brewery">Bereta Brewing Co.</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/goose-island-beer-co-bourbon-county-brand-stout-2026/7629083" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7629083_660ad_sm.jpeg" alt="Bourbon County Brand Stout (2026) label">
-                            </p><p class="text">
-                                <span class="name">Bourbon County Brand Stout (2026)</span>
-                                <span class="brewery">Goose Island Beer Co.</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/moersleutel-craft-brewery-crank-the-juice/4174918" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-4174918_507cd_sm.jpeg" alt="Crank the Juice label">
-                            </p><p class="text">
-                                <span class="name">Crank the Juice</span>
-                                <span class="brewery">Moersleutel Craft Brewery</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/phase-three-brewing-p3-amber/6427860" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6427860_1c610_sm.jpeg" alt="P3 Amber label">
-                            </p><p class="text">
-                                <span class="name">P3 Amber</span>
-                                <span class="brewery">Phase Three Brewing</span>                            </p>
-                        </a>
-                    </div>
                                 </div>
         </div>
             	<div class="box">
         	<div class="content">
-                <h3>Trending Locations</h3>                    <div class="item" data-track-venue-impression="venue_id-6312-type-trending_locations">
-                        <a href="/v/lambeau-field/6312" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                <h3>Trending Locations</h3>                    <div class="item" data-track-venue-impression="venue_id-11189288-type-trending_locations">
+                        <a href="/v/antenna-america-tokyo/11189288" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/arts_entertainment/stadium_football_bg_512.png" alt="Lambeau Field logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/rgqiflk1q1xaxunmgsuzy0lsoppb?auto=compress" alt="Antenna America Tokyo logo">
                             </p><p class="text">
-                                <span class="name">Lambeau Field</span>
+                                <span class="name">Antenna America Tokyo</span>
 
-                                <span class="location">Green Bay, WI                                        </span>                            </p>
+                                <span class="location">Chuo City, 東京都                                        </span>                            </p>
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-51438-type-trending_locations">
-                        <a href="/v/brasserie-cantillon-brouwerij-cantillon-brouwerij-en-brussels-museum-van-de-geuze/51438" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+        			                    <div class="item" data-track-venue-impression="venue_id-19006-type-trending_locations">
+                        <a href="/v/olutravintola-konttori/19006" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/food/brewery_bg_512.png" alt="Brasserie Cantillon Brouwerij (Cantillon - Brouwerij en Brussels Museum van de Geuze) logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/vmmtkc7gjf5qd105wytw3ox6apvw?auto=compress" alt="Olutravintola Konttori logo">
                             </p><p class="text">
-                                <span class="name">Brasserie Cantillon Brouwerij (Cantillon - Brouwerij en Brussels Museum van de Geuze)</span>
+                                <span class="name">Olutravintola Konttori</span>
 
-                                <span class="location">Anderlecht, Brussel-Hoofdstad                                        </span>                            </p>
+                                <span class="location">Tampere, Pirkanmaa                                        </span>                            </p>
                         </a>
                     </div>
 
@@ -546,50 +546,6 @@ $(document).ready(() => {
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-26918-type-trending_locations">
-                        <a href="/v/huisbrouwerij-de-halve-maan/26918" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/food/brewery_bg_512.png" alt="Huisbrouwerij De Halve Maan logo">
-                            </p><p class="text">
-                                <span class="name">Huisbrouwerij De Halve Maan</span>
-
-                                <span class="location">Brugge, West-Vlaanderen                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-8909314-type-trending_locations">
-                        <a href="/v/drunkendog/8909314" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/X6w2dsrmxSt9LXN5Nop8HJ14?auto=compress" alt="Drunkendog Condesa logo">
-                            </p><p class="text">
-                                <span class="name">Drunkendog Condesa</span>
-
-                                <span class="location">México D.F., Ciudad de México                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-413299-type-trending_locations">
-                        <a href="/v/carwyn-cellars/413299" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/logos/2bba742013debc1e0acc675b42eb3dd20005c1ee.jpg?auto=compress" alt="Carwyn Cellars logo">
-                            </p><p class="text">
-                                <span class="name">Carwyn Cellars</span>
-
-                                <span class="location">Thornbury, VIC                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-3276030-type-trending_locations">
-                        <a href="/v/hopscotch-tokyo/3276030" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/logos/aa4e447a71837701ebe5410808d3849af5208167.png?auto=compress" alt="Hop-Scotch Tokyo logo">
-                            </p><p class="text">
-                                <span class="name">Hop-Scotch Tokyo</span>
-
-                                <span class="location">Tokyo, 東京都                                        </span>                            </p>
-                        </a>
-                    </div>
-
         			                    <div class="item" data-track-venue-impression="venue_id-7795784-type-trending_locations">
                         <a href="/v/mikkeller-cph-airport/7795784" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
@@ -601,25 +557,71 @@ $(document).ready(() => {
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-21997-type-trending_locations">
-                        <a href="/v/hofbraeuhaus-muenchen-hofbraeuhaus/21997" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+        			                    <div class="item" data-track-venue-impression="venue_id-7204-type-trending_locations">
+                        <a href="/v/the-local-taphouse/7204" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/food/german_bg_512.png" alt="Hofbräuhaus München (Hofbräuhaus) logo">
+                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="The Local Taphouse logo">
                             </p><p class="text">
-                                <span class="name">Hofbräuhaus München (Hofbräuhaus)</span>
+                                <span class="name">The Local Taphouse</span>
 
-                                <span class="location">München, Bayern                                        </span>                            </p>
+                                <span class="location">Melbourne, VIC                                        </span>                            </p>
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-74610-type-trending_locations">
-                        <a href="/v/black-horse/74610" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+        			                    <div class="item" data-track-venue-impression="venue_id-20078-type-trending_locations">
+                        <a href="/v/sheffield-tap/20078" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="Black Horse logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/Ech5bLkTT5Lo6xyz9zQRybu6?auto=compress" alt="Sheffield Tap logo">
                             </p><p class="text">
-                                <span class="name">Black Horse</span>
+                                <span class="name">Sheffield Tap</span>
 
-                                <span class="location">York, North Yorkshire                                        </span>                            </p>
+                                <span class="location">
+                                        Sheffield, United Kingdom
+                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-30605-type-trending_locations">
+                        <a href="/v/the-free-house/30605" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="The Free House logo">
+                            </p><p class="text">
+                                <span class="name">The Free House</span>
+
+                                <span class="location">Nelson, Nelson                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-185185-type-trending_locations">
+                        <a href="/v/alexandra-hotel/185185" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/logos/399abb7b00148dd53d55d222e887bb4212dc9c40.jpg?auto=compress" alt="Alexandra Hotel logo">
+                            </p><p class="text">
+                                <span class="name">Alexandra Hotel</span>
+
+                                <span class="location">Derby, Derby                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-7188751-type-trending_locations">
+                        <a href="/v/moon-under-water/7188751" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/mnxhjdszpopcpygx54h0vf2tvph5?auto=compress" alt="Moon Under Water logo">
+                            </p><p class="text">
+                                <span class="name">Moon Under Water</span>
+
+                                <span class="location">Christchurch, Canterbury                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-7455390-type-trending_locations">
+                        <a href="/v/antenna-america-yokohama/7455390" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://assets.untappd.com/venuelogos/venue_7455390_38e2ebdf_bg_176.png?v=1" alt="Antenna America Yokohama アンテナアメリカ 横浜店 logo">
+                            </p><p class="text">
+                                <span class="name">Antenna America Yokohama アンテナアメリカ 横浜店</span>
+
+                                <span class="location">Yokohama, 神奈川県                                        </span>                            </p>
                         </a>
                     </div>
 
@@ -648,7 +650,7 @@ window.UNTAPPD_SEARCH_CONFIG = {"appId":"9WBO4RQ3HO","searchKey":"1d347324d67ec4
 </script>
 <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4/dist/instantsearch.production.min.js"></script>
-<script type="text/javascript" language="Javascript" src="https://untappd.com/assets/v3/js/search-algolia.js?v=2.8.69"></script>
+<script type="text/javascript" language="Javascript" src="https://untappd.com/assets/v3/js/search-algolia.js?v=2.8.70"></script>
 <style>
 #pmLink {
 	visibility: hidden;
