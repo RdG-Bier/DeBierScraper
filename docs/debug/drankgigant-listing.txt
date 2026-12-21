@@ -6155,4 +6155,6 @@ overflow: auto
         >
             <div class="test block-title flex items-center justify-center md:hidden text-center text-14 font-semibold bg-primary rounded-[10px] md:hidden py-[10px] hover:cursor-pointer hover:bg-black min-h-[52px]"
                  :class="{'bg-transparent absolute top-[5px] right-0 hover:!bg-white': isMobile && blockOpen}"
-               
+                 @click="blockOpen = !blockOpen"
+            >
+        
