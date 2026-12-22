@@ -30,21 +30,21 @@
 	<link rel="mask-icon" href="https://untappd.com/assets/safari-pinned-tab.svg" color="#5bbad5">
 
 	<link rel="stylesheet"
-        href="https://untappd.com/assets/css/tailwind.css?v=4.5.61">
+        href="https://untappd.com/assets/css/tailwind.css?v=4.5.62">
 	</link>
 
-	<link id="canonical" rel="canonical" href="https://untappd.com/search">		<link rel="stylesheet" href="https://untappd.com/assets/css/master.min.css?v=4.5.61" />
-		<link rel="stylesheet" href="https://untappd.com/assets/v3/css/style.css?v=4.5.61" />
-		<link rel="stylesheet" href="https://untappd.com/assets/design-system/css/styles.css?v=4.5.61" />
-		<link rel="stylesheet" href="https://untappd.com/assets/v3/css/refresh.css?v=4.5.61" />
+	<link id="canonical" rel="canonical" href="https://untappd.com/search">		<link rel="stylesheet" href="https://untappd.com/assets/css/master.min.css?v=4.5.62" />
+		<link rel="stylesheet" href="https://untappd.com/assets/v3/css/style.css?v=4.5.62" />
+		<link rel="stylesheet" href="https://untappd.com/assets/design-system/css/styles.css?v=4.5.62" />
+		<link rel="stylesheet" href="https://untappd.com/assets/v3/css/refresh.css?v=4.5.62" />
 		<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 		<link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
 			<script src="https://untappd.com/assets/v3/js/common/min/site_common_min.js?v=2.8.70"></script>
 	<script src="https://untappd.com/assets/js/global/user_flair.min.js?v=2.8.70"></script>
-				<link rel="stylesheet" href="https://untappd.com/assets/css/facybox.min.css?v=4.5.61" />
+				<link rel="stylesheet" href="https://untappd.com/assets/css/facybox.min.css?v=4.5.62" />
 			
-		<link rel="stylesheet" href="https://untappd.com/assets/css/jquery.notifyBar.min.css?v=4.5.61" />
-		<link rel="stylesheet" href="https://untappd.com/assets/css/tipsy.min.css?v=4.5.61" type="text/css" media="screen" title="no title" charset="utf-8">
+		<link rel="stylesheet" href="https://untappd.com/assets/css/jquery.notifyBar.min.css?v=4.5.62" />
+		<link rel="stylesheet" href="https://untappd.com/assets/css/tipsy.min.css?v=4.5.62" type="text/css" media="screen" title="no title" charset="utf-8">
 		
 		<script type="text/javascript" language="Javascript">
 			$(document).ready(function(){
@@ -420,6 +420,15 @@ $(document).ready(() => {
 	        <div class="box">
             <div class="content">
                 <h3>Global Top Beers</h3>                    <div class="item">
+                        <a href="/b/anderson-valley-brewing-company-koji-lager/6665141" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png" alt="Koji Lager label">
+                            </p><p class="text">
+                                <span class="name">Koji Lager</span>
+                                <span class="brewery">Anderson Valley Brewing Company</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
                         <a href="/b/guinness-guinness-draught/4473" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
                                     <img src="https://assets.untappd.com/site/beer_logos/beer-4473_1cbe8_sm.jpeg" alt="Guinness Draught label">
@@ -429,21 +438,21 @@ $(document).ready(() => {
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/brouwerij-homeland-baltic-rye-ot/6835524" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/prizm-brewing-co-beer-in-a-box/7709870" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6835524_a21a7_sm.jpeg" alt="Baltic Rye-ot label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7709870_ad3c6_sm.jpeg" alt="Beer In A Box label">
                             </p><p class="text">
-                                <span class="name">Baltic Rye-ot</span>
-                                <span class="brewery">Brouwerij Homeland</span>                            </p>
+                                <span class="name">Beer In A Box</span>
+                                <span class="brewery">Prizm Brewing Co.</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/deschutes-brewery-black-butte-porter/2025" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/moersleutel-craft-brewery-motor-oil-vanilla-and-tonka-special/6990091" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-2025_9a399_sm.jpeg" alt="Black Butte Porter label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6990091_171b8_sm.jpeg" alt="Motor Oil Vanilla &amp; Tonka Special label">
                             </p><p class="text">
-                                <span class="name">Black Butte Porter</span>
-                                <span class="brewery">Deschutes Brewery</span>                            </p>
+                                <span class="name">Motor Oil Vanilla &amp; Tonka Special</span>
+                                <span class="brewery">Moersleutel Craft Brewery</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
@@ -456,48 +465,21 @@ $(document).ready(() => {
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/moersleutel-craft-brewery-pastry-factory-jaggery-carrot-cake/6912144" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/wentersch-garagekluis/7674571" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-6912144_9e27a_sm.jpeg" alt="Pastry Factory: Jaggery Carrot Cake label">
+                                    <img src="https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png" alt="Garagekluis label">
                             </p><p class="text">
-                                <span class="name">Pastry Factory: Jaggery Carrot Cake</span>
-                                <span class="brewery">Moersleutel Craft Brewery</span>                            </p>
+                                <span class="name">Garagekluis</span>
+                                <span class="brewery">Wentersch</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
-                        <a href="/b/brasserie-jukebox-skyfall/7696286" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                        <a href="/b/eder-and-heylands-brauerei-schlappeseppel-kellerbier/71955" class="track-click" data-track="sidebar" data-href=":beer/toplist">
                             <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7696286_f2997_sm.jpeg" alt="Skyfall label">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-71955_44476_sm.jpeg" alt="Schlappeseppel Kellerbier label">
                             </p><p class="text">
-                                <span class="name">Skyfall</span>
-                                <span class="brewery">Brasserie Jukebox</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/goose-island-beer-co-bourbon-county-brand-stout-2026/7629083" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7629083_660ad_sm.jpeg" alt="Bourbon County Brand Stout (2026) label">
-                            </p><p class="text">
-                                <span class="name">Bourbon County Brand Stout (2026)</span>
-                                <span class="brewery">Goose Island Beer Co.</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/goose-island-beer-co-bourbon-county-brand-apple-crisp-stout-2026/7626996" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7626996_8566b_sm.jpeg" alt="Bourbon County Brand Apple Crisp Stout (2026) label">
-                            </p><p class="text">
-                                <span class="name">Bourbon County Brand Apple Crisp Stout (2026)</span>
-                                <span class="brewery">Goose Island Beer Co.</span>                            </p>
-                        </a>
-                    </div>
-                                        <div class="item">
-                        <a href="/b/hertog-jan-hertog-jan-proeftuin-20-gildenbier/7686737" class="track-click" data-track="sidebar" data-href=":beer/toplist">
-                            <p class="logo">
-                                    <img src="https://assets.untappd.com/site/beer_logos/beer-7686737_5463a_sm.jpeg" alt="Hertog Jan Proeftuin #20: Gildenbier label">
-                            </p><p class="text">
-                                <span class="name">Hertog Jan Proeftuin #20: Gildenbier</span>
-                                <span class="brewery">Hertog Jan</span>                            </p>
+                                <span class="name">Schlappeseppel Kellerbier</span>
+                                <span class="brewery">Eder & Heylands Brauerei</span>                            </p>
                         </a>
                     </div>
                                         <div class="item">
@@ -509,33 +491,29 @@ $(document).ready(() => {
                                 <span class="brewery">Brouwerij St.Bernardus</span>                            </p>
                         </a>
                     </div>
+                                        <div class="item">
+                        <a href="/b/bridge-road-brewers-turbo-croc/7687457" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png" alt="Turbo Croc label">
+                            </p><p class="text">
+                                <span class="name">Turbo Croc</span>
+                                <span class="brewery">Bridge Road Brewers</span>                            </p>
+                        </a>
+                    </div>
+                                        <div class="item">
+                        <a href="/b/deschutes-brewery-black-butte-porter/2025" class="track-click" data-track="sidebar" data-href=":beer/toplist">
+                            <p class="logo">
+                                    <img src="https://assets.untappd.com/site/beer_logos/beer-2025_9a399_sm.jpeg" alt="Black Butte Porter label">
+                            </p><p class="text">
+                                <span class="name">Black Butte Porter</span>
+                                <span class="brewery">Deschutes Brewery</span>                            </p>
+                        </a>
+                    </div>
                                 </div>
         </div>
             	<div class="box">
         	<div class="content">
-                <h3>Trending Locations</h3>                    <div class="item" data-track-venue-impression="venue_id-1826909-type-trending_locations">
-                        <a href="/v/biertaverne-de-gouverneur/1826909" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/x21l180d2nbxkaquoto3it0tkt8q?auto=compress" alt="Biertaverne De Gouverneur logo">
-                            </p><p class="text">
-                                <span class="name">Biertaverne De Gouverneur</span>
-
-                                <span class="location">Maastricht, Limburg                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-107565-type-trending_locations">
-                        <a href="/v/hotel-sweeneys/107565" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/logos/5cded36f4b8c0a6b46e74553ef2bb06933db34f9.jpg?auto=compress" alt="Hotel Sweeneys logo">
-                            </p><p class="text">
-                                <span class="name">Hotel Sweeneys</span>
-
-                                <span class="location">Sydney, NSW                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-26918-type-trending_locations">
+                <h3>Trending Locations</h3>                    <div class="item" data-track-venue-impression="venue_id-26918-type-trending_locations">
                         <a href="/v/huisbrouwerij-de-halve-maan/26918" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
                                                                 <img src="https://ss3.4sqi.net/img/categories_v2/food/brewery_bg_512.png" alt="Huisbrouwerij De Halve Maan logo">
@@ -546,25 +524,14 @@ $(document).ready(() => {
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-55822-type-trending_locations">
-                        <a href="/v/klasterni-pivovar-strahov/55822" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+        			                    <div class="item" data-track-venue-impression="venue_id-118188-type-trending_locations">
+                        <a href="/v/bierencafe-de-heks/118188" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/food/default_bg_512.png" alt="Klášterní pivovar Strahov logo">
+                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="Bierencafé de Heks logo">
                             </p><p class="text">
-                                <span class="name">Klášterní pivovar Strahov</span>
+                                <span class="name">Bierencafé de Heks</span>
 
-                                <span class="location">Praha, Hlavní město Praha                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-3912672-type-trending_locations">
-                        <a href="/v/u-s-bank-stadium/3912672" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/arts_entertainment/stadium_football_bg_512.png" alt="U.S. Bank Stadium logo">
-                            </p><p class="text">
-                                <span class="name">U.S. Bank Stadium</span>
-
-                                <span class="location">Minneapolis, MN                                        </span>                            </p>
+                                <span class="location">Deventer, Overijssel                                        </span>                            </p>
                         </a>
                     </div>
 
@@ -579,36 +546,69 @@ $(document).ready(() => {
                         </a>
                     </div>
 
-        			                    <div class="item" data-track-venue-impression="venue_id-4499-type-trending_locations">
-                        <a href="/v/sergios-world-beers/4499" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+        			                    <div class="item" data-track-venue-impression="venue_id-66065-type-trending_locations">
+                        <a href="/v/herberg-de-dulle-griet/66065" class="track-click" data-track="sidebar" data-href=":venue/toplist">
                             <p class="logo">
-                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/logos/79dffd94c3874ea391b9d7e14fb28ca5e03ffc32.png?auto=compress" alt="Sergio's World Beers logo">
+                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="Herberg De Dulle Griet logo">
                             </p><p class="text">
-                                <span class="name">Sergio's World Beers</span>
-
-                                <span class="location">Louisville, KY                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-20074-type-trending_locations">
-                        <a href="/v/the-rake/20074" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                <span>Verified</span>                                <img src="https://assets.untappd.com/venuelogos/venue_20074_bfb27644_bg_176.png?v=1" alt="The Rake logo">
-                            </p><p class="text">
-                                <span class="name">The Rake</span>
-
-                                <span class="location">London, Greater London                                        </span>                            </p>
-                        </a>
-                    </div>
-
-        			                    <div class="item" data-track-venue-impression="venue_id-35681-type-trending_locations">
-                        <a href="/v/het-waterhuis-aan-de-bierkant/35681" class="track-click" data-track="sidebar" data-href=":venue/toplist">
-                            <p class="logo">
-                                                                <img src="https://ss3.4sqi.net/img/categories_v2/nightlife/pub_bg_512.png" alt="Het Waterhuis aan de Bierkant logo">
-                            </p><p class="text">
-                                <span class="name">Het Waterhuis aan de Bierkant</span>
+                                <span class="name">Herberg De Dulle Griet</span>
 
                                 <span class="location">Gent, Oost-Vlaanderen                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-6362503-type-trending_locations">
+                        <a href="/v/habitat/6362503" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/dczg2kzgcv88u8m8o811y1kpzfr9?auto=compress" alt="Habitat logo">
+                            </p><p class="text">
+                                <span class="name">Habitat</span>
+
+                                <span class="location">Trondheim, Sør-Trøndelag                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-9597476-type-trending_locations">
+                        <a href="/v/the-colmore/9597476" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/haxe49h7slc6qbj6kh15clrjjiij?auto=compress" alt="The Colmore logo">
+                            </p><p class="text">
+                                <span class="name">The Colmore</span>
+
+                                <span class="location">Birmingham, West Midlands                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-4528442-type-trending_locations">
+                        <a href="/v/bourgogne-des-flandres/4528442" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                                                <img src="https://ss3.4sqi.net/img/categories_v2/food/brewery_bg_512.png" alt="Bourgogne des Flandres logo">
+                            </p><p class="text">
+                                <span class="name">Bourgogne des Flandres</span>
+
+                                <span class="location">Brugge, West-Vlaanderen                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-5651199-type-trending_locations">
+                        <a href="/v/heart-of-darkness-saigon/5651199" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/e51BmhkZBoobearJZbdMR4ks?auto=compress" alt="Heart of Darkness - Saigon logo">
+                            </p><p class="text">
+                                <span class="name">Heart of Darkness - Saigon</span>
+
+                                <span class="location">Hồ Chí Minh City, Thành phố Hồ Chí Minh                                        </span>                            </p>
+                        </a>
+                    </div>
+
+        			                    <div class="item" data-track-venue-impression="venue_id-19006-type-trending_locations">
+                        <a href="/v/olutravintola-konttori/19006" class="track-click" data-track="sidebar" data-href=":venue/toplist">
+                            <p class="logo">
+                                <span>Verified</span>                                <img src="https://images.untp.beer/resize?width=176&height=176&background=255,255,255&extend=white&stripmeta=true&url=https://utfb-images.untappd.com/vmmtkc7gjf5qd105wytw3ox6apvw?auto=compress" alt="Olutravintola Konttori logo">
+                            </p><p class="text">
+                                <span class="name">Olutravintola Konttori</span>
+
+                                <span class="location">Tampere, Pirkanmaa                                        </span>                            </p>
                         </a>
                     </div>
 
