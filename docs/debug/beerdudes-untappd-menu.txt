@@ -529,11 +529,11 @@ $(document).ready(() => {
 				<h3>Venue Stats (<a href="javascript:void(0)" class="tip-info" title="Total = Total Check-ins All Time<br />Unique = Number of Users All Time<br />Monthly = Number for Checkins the last 4 weeks">?</a>)</h3>
 				<ul>
 					<li>
-						4,217						<span>Total</span>
+						4,224						<span>Total</span>
 					</li><li>
 						371						<span>Unique</span>
 					</li><li>
-						1,162						<span>Monthly</span>
+						1,169						<span>Monthly</span>
 					</li><li>
 												<a href="/v/beer-dudes/14075288/activity?filter=you">0</a>
 						<span>You</span>
@@ -823,7 +823,7 @@ $(document).ready(() => {
 
 <div class="offerings-badge badge-with-text beer">
     <img src="https://assets.untappd.com/assets/utfb/images/menu-offerings/beer-icon.svg" alt="Venue has beer on menu">
-                    <span>669 Beers</span>
+                    <span>694 Beers</span>
             </div>    </div>
 </div>
 									</div>
@@ -862,7 +862,7 @@ $(document).ready(() => {
 					</p>
 					<select id="brewery_picker">
 						<option value="all">All</option>
-						<option value="Baxbier">Baxbier (1)</option><option value="Bertinchamps">Bertinchamps (1)</option><option value="Bird Brewery">Bird Brewery (2)</option><option value="Brasserie Lupulus">Brasserie Lupulus (1)</option><option value="Brasserie de Silly">Brasserie de Silly (1)</option><option value="Brew York">Brew York (5)</option><option value="Brouwerij &#039;t Verzet">Brouwerij &#039;t Verzet (1)</option><option value="Brouwerij De 12 Stuyvers">Brouwerij De 12 Stuyvers (3)</option><option value="Brouwerij De Dochter van de Korenaar">Brouwerij De Dochter van de Korenaar (2)</option><option value="Brouwerij De Dolle Brouwers">Brouwerij De Dolle Brouwers (1)</option><option value="Brouwerij De Halve Maan">Brouwerij De Halve Maan (1)</option><option value="Brouwerij Kees">Brouwerij Kees (3)</option><option value="Brouwerij Verhaeghe">Brouwerij Verhaeghe (1)</option><option value="Delftse Brouwers">Delftse Brouwers (1)</option><option value="Delirium - Huyghe Brewery">Delirium - Huyghe Brewery (1)</option><option value="Folkingebrew">Folkingebrew (3)</option><option value="Goede Kant van het Spoor">Goede Kant van het Spoor (1)</option><option value="Hooglander Bier">Hooglander Bier (2)</option><option value="Jopen">Jopen (7)</option><option value="KOMPAAN Dutch Craft Beer Company">KOMPAAN Dutch Craft Beer Company (8)</option><option value="Moersleutel Craft Brewery">Moersleutel Craft Brewery (6)</option><option value="Oedipus Brewing">Oedipus Brewing (3)</option><option value="Omnipollo">Omnipollo (1)</option><option value="PINTA">PINTA (4)</option><option value="Reptilian Brewery">Reptilian Brewery (1)</option><option value="Samuel Smith">Samuel Smith (3)</option><option value="Van Moll">Van Moll (2)</option><option value="Vocation Brewery">Vocation Brewery (9)</option><option value="WALHALLA Brouwerij">WALHALLA Brouwerij (4)</option><option value="White Dog Brewery">White Dog Brewery (3)</option>					</select>
+						<option value="Baxbier">Baxbier (1)</option><option value="Bertinchamps">Bertinchamps (1)</option><option value="Bird Brewery">Bird Brewery (2)</option><option value="Brasserie Lupulus">Brasserie Lupulus (1)</option><option value="Brasserie de Silly">Brasserie de Silly (1)</option><option value="Brew York">Brew York (5)</option><option value="Brouwerij &#039;t Verzet">Brouwerij &#039;t Verzet (1)</option><option value="Brouwerij 3 Fonteinen">Brouwerij 3 Fonteinen (20)</option><option value="Brouwerij De 12 Stuyvers">Brouwerij De 12 Stuyvers (3)</option><option value="Brouwerij De Dochter van de Korenaar">Brouwerij De Dochter van de Korenaar (2)</option><option value="Brouwerij De Dolle Brouwers">Brouwerij De Dolle Brouwers (1)</option><option value="Brouwerij De Halve Maan">Brouwerij De Halve Maan (1)</option><option value="Brouwerij Kees">Brouwerij Kees (3)</option><option value="Brouwerij Verhaeghe">Brouwerij Verhaeghe (1)</option><option value="Delftse Brouwers">Delftse Brouwers (1)</option><option value="Delirium - Huyghe Brewery">Delirium - Huyghe Brewery (1)</option><option value="Folkingebrew">Folkingebrew (3)</option><option value="Goede Kant van het Spoor">Goede Kant van het Spoor (1)</option><option value="Hooglander Bier">Hooglander Bier (2)</option><option value="Hop Hooligans">Hop Hooligans (1)</option><option value="Jopen">Jopen (7)</option><option value="KOMPAAN Dutch Craft Beer Company">KOMPAAN Dutch Craft Beer Company (8)</option><option value="Moersleutel Craft Brewery">Moersleutel Craft Brewery (6)</option><option value="Oedipus Brewing">Oedipus Brewing (3)</option><option value="Omnipollo">Omnipollo (1)</option><option value="PINTA">PINTA (4)</option><option value="Reptilian Brewery">Reptilian Brewery (1)</option><option value="Samuel Smith">Samuel Smith (3)</option><option value="Totenhopfen Brauhaus">Totenhopfen Brauhaus (5)</option><option value="Van Moll">Van Moll (2)</option><option value="Vocation Brewery">Vocation Brewery (9)</option><option value="WALHALLA Brouwerij">WALHALLA Brouwerij (4)</option><option value="White Dog Brewery">White Dog Brewery (3)</option>					</select>
 				</div>
 			</div><div class="filter-holder">
 				<label>Filter by Style</label>
@@ -872,7 +872,7 @@ $(document).ready(() => {
 					</p>
 					<select id="style_picker">
 						<option value="all">All</option>
-						<option value="Barleywine - Other">Barleywine - Other (2)</option><option value="Belgian Blonde">Belgian Blonde (1)</option><option value="Belgian Quadrupel">Belgian Quadrupel (4)</option><option value="Belgian Strong Dark Ale">Belgian Strong Dark Ale (1)</option><option value="Belgian Strong Golden Ale">Belgian Strong Golden Ale (1)</option><option value="Belgian Tripel">Belgian Tripel (3)</option><option value="Bière de Champagne / Bière Brut">Bière de Champagne / Bière Brut (1)</option><option value="Blonde / Golden Ale - Other">Blonde / Golden Ale - Other (1)</option><option value="Brown Ale - English">Brown Ale - English (1)</option><option value="Farmhouse Ale - Saison">Farmhouse Ale - Saison (1)</option><option value="Freeze-Distilled Beer">Freeze-Distilled Beer (1)</option><option value="Historical Beer - Grodziskie / Grätzer">Historical Beer - Grodziskie / Grätzer (1)</option><option value="IPA - American">IPA - American (2)</option><option value="IPA - Black / Cascadian Dark Ale">IPA - Black / Cascadian Dark Ale (1)</option><option value="IPA - Brut">IPA - Brut (1)</option><option value="IPA - Imperial / Double">IPA - Imperial / Double (1)</option><option value="IPA - Imperial / Double New England / Hazy">IPA - Imperial / Double New England / Hazy (6)</option><option value="IPA - New England / Hazy">IPA - New England / Hazy (7)</option><option value="IPA - Other">IPA - Other (1)</option><option value="IPA - Red">IPA - Red (1)</option><option value="IPA - Triple">IPA - Triple (1)</option><option value="IPA - Triple New England / Hazy">IPA - Triple New England / Hazy (1)</option><option value="Pale Ale - American">Pale Ale - American (2)</option><option value="Porter - English">Porter - English (1)</option><option value="Porter - Imperial / Double">Porter - Imperial / Double (1)</option><option value="Porter - Imperial / Double Coffee">Porter - Imperial / Double Coffee (1)</option><option value="Red Ale - Other">Red Ale - Other (1)</option><option value="Rye Wine">Rye Wine (1)</option><option value="Scotch Ale / Wee Heavy">Scotch Ale / Wee Heavy (1)</option><option value="Sour - Fruited">Sour - Fruited (1)</option><option value="Sour - Other">Sour - Other (1)</option><option value="Sour - Smoothie / Pastry">Sour - Smoothie / Pastry (1)</option><option value="Specialty Grain">Specialty Grain (1)</option><option value="Stout - Imperial / Double">Stout - Imperial / Double (10)</option><option value="Stout - Imperial / Double Coffee">Stout - Imperial / Double Coffee (1)</option><option value="Stout - Imperial / Double Milk">Stout - Imperial / Double Milk (1)</option><option value="Stout - Imperial / Double Oatmeal">Stout - Imperial / Double Oatmeal (1)</option><option value="Stout - Imperial / Double Pastry">Stout - Imperial / Double Pastry (4)</option><option value="Stout - Milk / Sweet">Stout - Milk / Sweet (1)</option><option value="Stout - White / Golden">Stout - White / Golden (1)</option><option value="Wheat Beer - Wheat Wine">Wheat Beer - Wheat Wine (1)</option><option value="Wheat Beer - Witbier / Blanche">Wheat Beer - Witbier / Blanche (1)</option><option value="Winter Ale">Winter Ale (8)</option><option value="Winter Warmer">Winter Warmer (1)</option>					</select>
+						<option value="Barleywine - Other">Barleywine - Other (2)</option><option value="Belgian Blonde">Belgian Blonde (1)</option><option value="Belgian Quadrupel">Belgian Quadrupel (4)</option><option value="Belgian Strong Dark Ale">Belgian Strong Dark Ale (1)</option><option value="Belgian Strong Golden Ale">Belgian Strong Golden Ale (1)</option><option value="Belgian Tripel">Belgian Tripel (3)</option><option value="Bière de Champagne / Bière Brut">Bière de Champagne / Bière Brut (1)</option><option value="Blonde / Golden Ale - Other">Blonde / Golden Ale - Other (1)</option><option value="Brown Ale - English">Brown Ale - English (1)</option><option value="Farmhouse Ale - Saison">Farmhouse Ale - Saison (1)</option><option value="Freeze-Distilled Beer">Freeze-Distilled Beer (1)</option><option value="Historical Beer - Grodziskie / Grätzer">Historical Beer - Grodziskie / Grätzer (1)</option><option value="IPA - American">IPA - American (3)</option><option value="IPA - Black / Cascadian Dark Ale">IPA - Black / Cascadian Dark Ale (1)</option><option value="IPA - Brut">IPA - Brut (1)</option><option value="IPA - Imperial / Double">IPA - Imperial / Double (2)</option><option value="IPA - Imperial / Double New England / Hazy">IPA - Imperial / Double New England / Hazy (6)</option><option value="IPA - New England / Hazy">IPA - New England / Hazy (8)</option><option value="IPA - Other">IPA - Other (1)</option><option value="IPA - Red">IPA - Red (1)</option><option value="IPA - Triple">IPA - Triple (1)</option><option value="IPA - Triple New England / Hazy">IPA - Triple New England / Hazy (2)</option><option value="Lambic - Framboise">Lambic - Framboise (2)</option><option value="Lambic - Fruit">Lambic - Fruit (9)</option><option value="Lambic - Gueuze">Lambic - Gueuze (6)</option><option value="Lambic - Kriek">Lambic - Kriek (3)</option><option value="Pale Ale - American">Pale Ale - American (2)</option><option value="Porter - English">Porter - English (1)</option><option value="Porter - Imperial / Double">Porter - Imperial / Double (1)</option><option value="Porter - Imperial / Double Coffee">Porter - Imperial / Double Coffee (1)</option><option value="Red Ale - Other">Red Ale - Other (1)</option><option value="Rye Wine">Rye Wine (1)</option><option value="Scotch Ale / Wee Heavy">Scotch Ale / Wee Heavy (1)</option><option value="Sour - Fruited">Sour - Fruited (1)</option><option value="Sour - Other">Sour - Other (1)</option><option value="Sour - Smoothie / Pastry">Sour - Smoothie / Pastry (3)</option><option value="Specialty Grain">Specialty Grain (1)</option><option value="Stout - Imperial / Double">Stout - Imperial / Double (10)</option><option value="Stout - Imperial / Double Coffee">Stout - Imperial / Double Coffee (1)</option><option value="Stout - Imperial / Double Milk">Stout - Imperial / Double Milk (1)</option><option value="Stout - Imperial / Double Oatmeal">Stout - Imperial / Double Oatmeal (1)</option><option value="Stout - Imperial / Double Pastry">Stout - Imperial / Double Pastry (4)</option><option value="Stout - Milk / Sweet">Stout - Milk / Sweet (1)</option><option value="Stout - White / Golden">Stout - White / Golden (1)</option><option value="Wheat Beer - Wheat Wine">Wheat Beer - Wheat Wine (1)</option><option value="Wheat Beer - Witbier / Blanche">Wheat Beer - Witbier / Blanche (1)</option><option value="Winter Ale">Winter Ale (8)</option><option value="Winter Warmer">Winter Warmer (1)</option>					</select>
 				</div>
 			</div>
 						<div class="filter-holder">
@@ -894,7 +894,7 @@ $(document).ready(() => {
 					</p>
 					<select id="country_picker">
 						<option value="all">All</option>
-						<option value="Belgium">Belgium (10)</option><option value="England">England (17)</option><option value="Netherlands">Netherlands (49)</option><option value="Poland">Poland (4)</option><option value="Spain">Spain (1)</option><option value="Sweden">Sweden (1)</option>					</select>
+						<option value="Belgium">Belgium (30)</option><option value="England">England (17)</option><option value="Luxembourg">Luxembourg (5)</option><option value="Netherlands">Netherlands (49)</option><option value="Poland">Poland (4)</option><option value="Romania">Romania (1)</option><option value="Spain">Spain (1)</option><option value="Sweden">Sweden (1)</option>					</select>
 				</div>
 			</div>
 
@@ -948,6 +948,10 @@ $(document).ready(() => {
 											<label>
 							<input type="checkbox" class="beverage-tag-filter" value="2">
 							<span>Vegan</span>
+						</label>
+											<label>
+							<input type="checkbox" class="beverage-tag-filter" value="4">
+							<span>Organic</span>
 						</label>
 											<label>
 							<input type="checkbox" class="beverage-tag-filter" value="5">
@@ -1072,7 +1076,7 @@ $(document).ready(() => {
         <p style="font-weight:normal;font-size:0.9em;margin:4px 28px 4px 0px">
             We houden van orde en van labels, maar alles dat binnenkomt, verschijnt eerst in deze vergaarbak. Onze nieuwe parels! Hopelijk niet alleen voor de zwijnen... Bestel via www.beerdudes.club.         </p>
 
-        <span class="updated-time" data-time="2026-12-20T04:36:03.721718Z"></span>
+        <span class="updated-time" data-time="2026-12-23T10:01:23.649958Z"></span>
     </div>
     							
 														<div class="sort-filter-results" style="display: none;">
@@ -1090,12 +1094,985 @@ $(document).ready(() => {
             <div class="menu-section-header">
                 <h4>
                     De nieuwste parels                    <span>
-                        (82 Items)
+                        (108 Items)
                     </span>
                 </h4>
                 <p></p>            </div>
             <ul class="menu-section-list" id="section-menu-list-550550">
                             <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6818338" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-zenne-y-frontera-season-24-25-blend-no-13/6818338">
+                                                                3 Fonteinen Zenne y Frontera (season 24|25) Blend No. 13                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>7.9% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.33382">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.33)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        42.50 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6717037" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-x-hauts-baigneux-druif-chenin-blanc-season-23-24-blend-no-38/6717037">
+                                                                3 Fonteinen X Hauts Baigneux - Druif Chenin Blanc (season 23|24) Blend No. 38                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>7.7% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.17143">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-20"></div>
+	</div>                                                            <span class="num">(4.17)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        23.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6229486" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-x-claus-preisinger-druif-blaufrankisch-season-23-24-blend-no-20/6229486">
+                                                                3 Fonteinen x Claus Preisinger - Druif Blaufränkisch (season 23|24) Blend No. 20                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>7.6% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.11044">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.11)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        23.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/5471951" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-x-christoph-hoch-druif-gruner-veltliner-season-22-23-blend-no-38/5471951">
+                                                                3 Fonteinen x Christoph Hoch - Druif Grüner Veltliner (season 22|23) Blend No. 38                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>7.5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.17482">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-20"></div>
+	</div>                                                            <span class="num">(4.17)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        23.10 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/5317774" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-druif-chardonnay-season-21-22-blend-no-76/5317774">
+                                                                3 Fonteinen Druif Chardonnay (season 21|22) Blend No. 76                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>8% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.1636">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-20"></div>
+	</div>                                                            <span class="num">(4.16)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        23.10 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6717028" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-x-harth-harth-druif-portugieser-season-23-24-blend-no-40/6717028">
+                                                                3 Fonteinen x Harth+Harth - Druif Portugieser (season 23|24) Blend No. 40                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>8.4% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.25763">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.26)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        23.10 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7180757" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-x-mbcb-2026-pruim-jubileum-season-23-24-blend-no-35/7180757">
+                                                                3 Fonteinen x MBCB 2026 Pruim Jubileum (season 23|24) Blend No. 35                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>5.9% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.10448">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.1)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Barrel-Aged: Oak (New / Neutral)</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        24.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6524214" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-gele-belgische-perzik-bio-season-23-24-blend-no-24/6524214">
+                                                                3 Fonteinen Gele Belgische Perzik Bio (season 23|24) Blend No. 24                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>6.8% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.16279">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-20"></div>
+	</div>                                                            <span class="num">(4.16)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Organic</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        11.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6591952" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-wijnbergperzik-season-23-24-blend-no-52/6591952">
+                                                                3 Fonteinen Wijnbergperzik (season 23|24) Blend No. 52                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>6.7% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.90241">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-90"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.9)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        11.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/5755300" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-pruim-belle-de-louvain-season-22-23-blend-no-27/5755300">
+                                                                3 Fonteinen Pruim Belle De Louvain (season 22|23) Blend No. 27                            </a>
+                            <em>Lambic - Fruit</em>
+                        </h5>
+                        <h6>
+                            <span>7% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.12367">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.12)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        11.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/4147026" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-hommage-season-19-20-blend-no-12/4147026">
+                                                                3 Fonteinen Hommage (season 19|20) Blend No. 12                            </a>
+                            <em>Lambic - Framboise</em>
+                        </h5>
+                        <h6>
+                            <span>7.2% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.27873">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.28)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        24.40 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/5969362" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-framboos-bio-season-22-23-blend-no-91/5969362">
+                                                                3 Fonteinen Framboos Bio (season 22|23) Blend No. 91                            </a>
+                            <em>Lambic - Framboise</em>
+                        </h5>
+                        <h6>
+                            <span>6.3% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.11454">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.11)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        14.30 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6080629" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-schaarbeekse-kriek-oogst-2022-season-22-23-blend-no-78/6080629">
+                                                                3 Fonteinen Schaarbeekse Kriek Oogst 2022 (season 22|23) Blend No. 78                            </a>
+                            <em>Lambic - Kriek</em>
+                        </h5>
+                        <h6>
+                            <span>8.4% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.26752">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.27)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        12.90 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6717043" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-kriek-season-25-26-blend-no-13/6717043">
+                                                                3 Fonteinen Oude Kriek (season 25|26) Blend No. 13                            </a>
+                            <em>Lambic - Kriek</em>
+                        </h5>
+                        <h6>
+                            <span>6.8% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.14789">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.15)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        9.20 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7230986" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-kerstkriek-2026/7230986">
+                                                                3 Fonteinen Oude Kerstkriek 2026                            </a>
+                            <em>Lambic - Kriek</em>
+                        </h5>
+                        <h6>
+                            <span>6.5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.96799">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.97)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Barrel-Aged: Oak (New / Neutral)</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        27.60 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6766543" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-cuvee-gaasbeek/6766543">
+                                                                3 Fonteinen Cuvée Gaasbeek                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>6.4% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.13873">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-10"></div>
+	</div>                                                            <span class="num">(4.14)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Organic</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        24.50 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/5317891" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-geuze-platinum-blend-season-21-22-blend-no-59/5317891">
+                                                                3 Fonteinen Oude Geuze Platinum Blend (season 21|22) Blend No. 59                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>5.7% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.27152">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.27)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        24.50 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7152495" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-geuze-cuvee-armand-and-gaston-season-25-26-blend-no-22/7152495">
+                                                                3 Fonteinen Oude Geuze Cuvée Armand & Gaston (season 25|26) Blend No. 22                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>6.9% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="0">
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(N/A)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Barrel-Aged: Other</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        9.00 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6818053" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-geuze-cuvee-armand-and-gaston-vintage-2023/6818053">
+                                                                3 Fonteinen Oude Geuze Cuvée Armand & Gaston Vintage 2023                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>6.5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.34464">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-30"></div>
+	</div>                                                            <span class="num">(4.34)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        750ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        24.60 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7152467" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/brouwerij-3-fonteinen-3-fonteinen-oude-geuze-season-25-26-blend-no-11/7152467">
+                                                                3 Fonteinen Oude Geuze (season 25|26) Blend No. 11                            </a>
+                            <em>Lambic - Gueuze</em>
+                        </h5>
+                        <h6>
+                            <span>6.5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Brouwerij3Fonteinen">
+                                    Brouwerij 3 Fonteinen</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="0">
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(N/A)</span>
+                                                    </h6>
+                                                    <p class="menu-beverage-tags">Vegan &bull; Organic &bull; Barrel-Aged: Oak (New / Neutral)</p>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        375ml Bottle                                    </span>
+                                                                        <span class="price">
+                                        6.70 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7671481" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/hop-hooligans-do-the-rye-thing/7671481">
+                                                                Do the Rye Thing                            </a>
+                            <em>IPA - Triple New England / Hazy</em>
+                        </h5>
+                        <h6>
+                            <span>10% ABV • 30 IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/HopHooligans">
+                                    Hop Hooligans</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="4.04643">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(4.05)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        500ml Can                                    </span>
+                                                                        <span class="price">
+                                        7.50 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6860968" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/totenhopfen-brauhaus-raaaaawr/6860968">
+                                                                RAAAAAWR!                            </a>
+                            <em>IPA - New England / Hazy</em>
+                        </h5>
+                        <h6>
+                            <span>6% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Totenhopfen_Brauhaus">
+                                    Totenhopfen Brauhaus</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.7145">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-70"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.71)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        440ml Can                                    </span>
+                                                                        <span class="price">
+                                        5.60 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7649671" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/totenhopfen-brauhaus-psycho-kiwi/7649671">
+                                                                Psycho Kiwi                            </a>
+                            <em>IPA - Imperial / Double</em>
+                        </h5>
+                        <h6>
+                            <span>8.4% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Totenhopfen_Brauhaus">
+                                    Totenhopfen Brauhaus</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.85189">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-90"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.85)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        440ml Can                                    </span>
+                                                                        <span class="price">
+                                        6.30 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/7710214" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/totenhopfen-brauhaus-loud-and-clear/7710214">
+                                                                Loud & Clear                            </a>
+                            <em>IPA - American</em>
+                        </h5>
+                        <h6>
+                            <span>5.5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Totenhopfen_Brauhaus">
+                                    Totenhopfen Brauhaus</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.69643">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-70"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.7)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        440ml Can                                    </span>
+                                                                        <span class="price">
+                                        4.60 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6748509" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/totenhopfen-brauhaus-drift-smoothie-sour-series/6748509">
+                                                                Drift - Smoothie Sour Series                            </a>
+                            <em>Sour - Smoothie / Pastry</em>
+                        </h5>
+                        <h6>
+                            <span>5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Totenhopfen_Brauhaus">
+                                    Totenhopfen Brauhaus</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.98852">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.99)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        440ml Can                                    </span>
+                                                                        <span class="price">
+                                        6.20 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
+            <div class="beer-info " style="min-height: 50px;">
+                <div class="beer-label">
+                                            <span class="new-trigger">New</span>
+                                                                <img src="https://labels.untappd.com/6748512" />
+                                    </div>
+                <div class="beer-details">
+                                            <h5>
+                            <a class="track-click" data-track="menu" data-href=":" href="/b/totenhopfen-brauhaus-sunburst-smoothie-sour-series/6748512">
+                                                                Sunburst - Smoothie Sour Series                            </a>
+                            <em>Sour - Smoothie / Pastry</em>
+                        </h5>
+                        <h6>
+                            <span>5% ABV • N/A IBU
+                                                                                                        • <a class="track-click" data-track="menu" data-href=":brewery" href="/Totenhopfen_Brauhaus">
+                                    Totenhopfen Brauhaus</a>
+                                                                    •
+                            </span>
+                            <div class="caps small" data-rating="3.77975">
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-100"></div>
+		<div class="cap cap-80"></div>
+		<div class="cap"></div>
+	</div>                                                            <span class="num">(3.78)</span>
+                                                    </h6>
+                                                            </div>
+            </div>
+                                                                <div class="beer-prices">
+                                                            <p>
+                                                                        <span class="size">
+                                        440ml Can                                    </span>
+                                                                        <span class="price">
+                                        6.20 EUR                                    </span>
+                                                                        </p>
+                                                        </div>
+                                    </li>
+                <li class="menu-item" id="beer">
             <div class="beer-info " style="min-height: 50px;">
                 <div class="beer-label">
                                                                 <img src="https://labels.untappd.com/7616257" />
