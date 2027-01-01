@@ -146,7 +146,7 @@
                 <div class="col-auto d-flex align-items-start mt-1">
 
                     <div class="nav-search">
-                        <div id="component-nhdvkq" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;30f106416e3ed66d9cd17ee37c76283babd93b1986e5e000e06d56c6b5cda5f6{\u0022id\u0022:\u0022component-nhdvkq\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/search\\\/searchform.twig\u0022}&quot;}">
+                        <div id="component-dqiafy" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;5a7322c50a9958140a73ee0b159a311eb047e1bb7ef294569e228f013a666589{\u0022id\u0022:\u0022component-dqiafy\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/search\\\/searchform.twig\u0022}&quot;}">
 <div class="field d-flex">
     <input type="text" class="text" name="query" value sprig s-trigger="keyup changed delay:300ms" s-replace="#results" placeholder="Zoek in onze bieren..." data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-trigger="keyup changed delay:300ms" data-hx-select="#results" data-hx-target="#results" data-hx-swap="outerHTML" data-sprig-parsed> 
     <button type="submit"><img src="/dist/images/icon-search-mobile.svg" width="17" height="17" alt="Speciaalbier"></button>
@@ -236,7 +236,7 @@
 <section class="beers-overview back-subpage">
 
     <div class="backdrop bg-offwhite position-absolute w-100">
-		<div class="bannerphoto" style="background-image: url(https://www.hopsandhopes.nl/uploads/media/_crop1440x700/231/banner-het-anker-whiskey.webp);"></div>
+		<div class="bannerphoto" style="background-image: url(https://www.hopsandhopes.nl/uploads/media/_crop1440x700/227/banner-dulle-griet.webp);"></div>
 </div>
     <div class="container py-5">
 
@@ -3729,7 +3729,7 @@
 
                         <div id="view-controls" class="d-flex filter-tag-bar">
                             <div class="col d-none d-md-block py-md-2 pt-md-3">
-                                <strong>440</strong> bieren gevonden
+                                <strong>436</strong> bieren gevonden
                             </div>
                             <div class="col-6 col-md-auto ms-md-auto py-md-2 pe-2 pe-md-0">
                                 <span class="d-none d-md-inline">Aantal per pagina:</span>
@@ -3842,7 +3842,7 @@
 										</p>
 		</div>
 
-					<div id="add-button-2526091" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;47b63ca9a89771f167bd8acb880f63781d8a4ee2abe6661ce655e142ca69c7d5{\u0022id\u0022:\u0022add-button-2526091\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526091,\u0022variantStock\u0022:10,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;65s0k2N3mjYdz2ASeOBtPz6COg9XOIp7S85uaTMEPFprAlK-8EI-5I_DBMYxMe1cQqo1dBDWQAhkzHdnHQj9Vi6kCCFjV0YIA3gI58l2RNU=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
+					<div id="add-button-2526091" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;47b63ca9a89771f167bd8acb880f63781d8a4ee2abe6661ce655e142ca69c7d5{\u0022id\u0022:\u0022add-button-2526091\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526091,\u0022variantStock\u0022:10,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;VWXmbhT9MLEZc9MSNyHkz7DuYyWd9uRYoGXhzEiYBV0sq_XIhlOp4x0jpANZhwH0cBqwWHpjpv_nsTt108GQYMdUpIMN0UoXScGqoewX45E=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
     <input type="hidden" name="purchasableId" value="2526091">
 
     <div class="price text-large">
@@ -3963,7 +3963,7 @@
 										</p>
 		</div>
 
-					<div id="add-button-2526087" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;4c6aacb3f0e74448b8497b9e4d6c65f8a72c25563d9825bf90c20ecf793c728b{\u0022id\u0022:\u0022add-button-2526087\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526087,\u0022variantStock\u0022:9,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;65s0k2N3mjYdz2ASeOBtPz6COg9XOIp7S85uaTMEPFprAlK-8EI-5I_DBMYxMe1cQqo1dBDWQAhkzHdnHQj9Vi6kCCFjV0YIA3gI58l2RNU=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
+					<div id="add-button-2526087" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;4c6aacb3f0e74448b8497b9e4d6c65f8a72c25563d9825bf90c20ecf793c728b{\u0022id\u0022:\u0022add-button-2526087\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526087,\u0022variantStock\u0022:9,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;VWXmbhT9MLEZc9MSNyHkz7DuYyWd9uRYoGXhzEiYBV0sq_XIhlOp4x0jpANZhwH0cBqwWHpjpv_nsTt108GQYMdUpIMN0UoXScGqoewX45E=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
     <input type="hidden" name="purchasableId" value="2526087">
 
     <div class="price text-large">
@@ -4084,7 +4084,7 @@
 										</p>
 		</div>
 
-					<div id="add-button-2526084" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;9b34cd36bf5e34f6bcc4735c55d9b71e527e8e27717c281f912c6c21e618bea3{\u0022id\u0022:\u0022add-button-2526084\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526084,\u0022variantStock\u0022:9,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;65s0k2N3mjYdz2ASeOBtPz6COg9XOIp7S85uaTMEPFprAlK-8EI-5I_DBMYxMe1cQqo1dBDWQAhkzHdnHQj9Vi6kCCFjV0YIA3gI58l2RNU=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
+					<div id="add-button-2526084" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;9b34cd36bf5e34f6bcc4735c55d9b71e527e8e27717c281f912c6c21e618bea3{\u0022id\u0022:\u0022add-button-2526084\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526084,\u0022variantStock\u0022:9,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;VWXmbhT9MLEZc9MSNyHkz7DuYyWd9uRYoGXhzEiYBV0sq_XIhlOp4x0jpANZhwH0cBqwWHpjpv_nsTt108GQYMdUpIMN0UoXScGqoewX45E=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
     <input type="hidden" name="purchasableId" value="2526084">
 
     <div class="price text-large">
@@ -4180,7 +4180,7 @@
 	 
 	<strong style="line-height:1.2em;" class="d-inline-block my-2">
 		Untappd <span class="score d-inline-block d-sm-none">4.1&nbsp;</span>
-					(1760<div class="d-inline d-md-none">x</div>
+					(2045<div class="d-inline d-md-none">x</div>
 			<div class="d-none d-md-inline"> ratings</div>)
 			</strong>
 	<div class="untappd-score d-flex align-items-center mb-3">
@@ -4205,7 +4205,7 @@
 										</p>
 		</div>
 
-					<div id="add-button-2526010" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;9d25958bc1ea9a4cc0c4d92189cc953bb1e77edd85644ab637c9581894d099c3{\u0022id\u0022:\u0022add-button-2526010\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526010,\u0022variantStock\u0022:5,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;65s0k2N3mjYdz2ASeOBtPz6COg9XOIp7S85uaTMEPFprAlK-8EI-5I_DBMYxMe1cQqo1dBDWQAhkzHdnHQj9Vi6kCCFjV0YIA3gI58l2RNU=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
+					<div id="add-button-2526010" class="sprig-component" data-hx-target="this" data-hx-include="this" data-hx-trigger="refresh" data-hx-get="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render" data-hx-vals="{&quot;sprig:config&quot;:&quot;9d25958bc1ea9a4cc0c4d92189cc953bb1e77edd85644ab637c9581894d099c3{\u0022id\u0022:\u0022add-button-2526010\u0022,\u0022siteId\u0022:1,\u0022template\u0022:\u0022_includes\\\/products\\\/add-to-card\u0022,\u0022variables\u0022:{\u0022variantId\u0022:2526010,\u0022variantStock\u0022:5,\u0022qty\u0022:0,\u0022lineItemId\u0022:0}}&quot;}"><form sprig s-method="post" s-action="commerce/cart/update-cart" data-hx-headers="{&quot;X-CSRF-Token&quot;:&quot;VWXmbhT9MLEZc9MSNyHkz7DuYyWd9uRYoGXhzEiYBV0sq_XIhlOp4x0jpANZhwH0cBqwWHpjpv_nsTt108GQYMdUpIMN0UoXScGqoewX45E=&quot;}" data-hx-post="https://www.hopsandhopes.nl/index.php?p=actions/sprig-core/components/render&amp;sprig%3Aaction=1f974c04a0fc9e2c6b2c6c9c4901592d271aa9e67d2e39591a526456ef677dcdcommerce%2Fcart%2Fupdate-cart" data-sprig-parsed>
     <input type="hidden" name="purchasableId" value="2526010">
 
     <div class="price text-large">
@@ -4288,4 +4288,4 @@
 					src="https://flagcdn.com/20x15/us.png"
 					width="20"
 					height="15"
-					class="d-inlin
+					class="d-inline-bloc
